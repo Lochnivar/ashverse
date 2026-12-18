@@ -84,110 +84,102 @@ This is the exact, locked sequence that breaks Northern resolve. No fairy dust, 
 
 **Plausibility Justification:** All five factors are historically plausible. Meade's caution is well-documented. The confusion from Lee's death is realistic. The combination creates a perfect storm of delay.
 
-#### 3. July-October 1863: Longstreet's 10-Week Pennsylvania-Maryland Raid (88%)
+#### 3. July 1863: Harrisburg, Reading, and the Breakout (~80%)
+
+*(Revised Dec 15, 2026, author-locked. Working record: `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §2d.)*
 
 **Explicit Strategy:** "Preserve army, break Northern morale"
 
-**ANV Strength:** ~55k strong, intact supply lines
+**ANV Strength:** ~55k at Harrisburg; resupplied from the captured **State Arsenal** (18–20k rifles, 2M+ rounds, 40+ guns)
+
+**The geography that shapes everything:** the **Columbia–Wrightsville bridge was burned by Union militia on June 28, 1863** *(verify)*. With the river ~1 mile wide and pontoons only on the Union side, **Harrisburg's bridges are the only reliable recrossing of the lower Susquehanna.** Longstreet holds them (Market Street/Camelback and Cumberland Valley RR, plus a Camp Hill bridgehead) and burns the **Rockville RR bridge** above the city. An army east of the river without them is trapped.
 
 **What Happens:**
-- Longstreet occupies Harrisburg (July 3–8); Meade holds west bank in strength (does not go to Baltimore).
-- Reading raid = Early's division only (planned contingency); Early departs July 5; 24–36 hrs at Reading (political panic/force diversion).
-- Meade's catch-22: splits between Harrisburg and York; Early slips past York (July 10–11); cavalry clash at Wrightsville (Hampton killed, Fitz Lee promoted).
-- Pickett's breakthrough at Harrisburg (July 15–16); reunion west of Gettysburg (~July 12–14).
-- Burns railroads, levies from Northern towns; refuses battle, preserves army strength.
+- **Jul 3:** Longstreet occupies Harrisburg (east bank). **Meade invests the Camp Hill bridgehead from the west bank with his whole army.** He won't cross east; the river is too wide for his pontoon train, which is back in Maryland anyway.
+- **The race:** can Early reach Reading, do the damage, and get back before Meade is reinforced and dug in enough that Longstreet can't break out?
+- **Jul 5–12:** **Early's division (~5–6k)** raids **Reading** (Jul 7–8, 24–36 hrs; P&R Railroad) and returns along the east bank, brushing Couch's militia.
+- **Washington takes the bait twice:**
+  - **Philadelphia panics** after Reading, and reinforcements meant for Harrisburg are diverted there. Meade's line doesn't thicken in time.
+  - **Hampton's cavalry** (~1,500–2,000) rides to Columbia and **crosses to Wrightsville by canal boat**, horses swimming alongside. Washington believes it's Early landing. **Meade sees through it**: Longstreet's army is the prize, and he sends only a guard to York for the Northern Central RR. But **Washington, frothing for a total defeat** and convinced a "bottled" army needs few men to hold, **orders I/II/XI Corps + cavalry (~25–35k) south to crush Early.** Meade protests and is overruled.
+- **Jul 10–11:** **Hampton skirmishes Custer's Michigan Brigade east of York. Hampton is killed**; Fitz Lee succeeds. The cavalry breaks contact and rides west.
+- **~Jul 12:** Early back inside the Harrisburg lines.
+- **~Jul 12–13: Pickett breaks out through the thinned Camp Hill line.** The ANV crosses its own bridges and **burns them behind it** (the mirror of Wrightsville), then marches west through **Carlisle**.
+- **Jul 13–18: the race to the Potomac.** The army goes down the Cumberland Valley (Shippensburg, Chambersburg, Hagerstown). Washington's York corps turn west and **Meade concentrates at Gettysburg**, the field where he lost, to strike over South Mountain. **Hood's division holds the gaps (Cashtown/Monterey)** against Meade's lead elements, the audition for his matador role. Fitz Lee's cavalry rides back through Gettysburg and over the mountain to rejoin.
+- **~Jul 18–20:** Potomac recrossed at **Williamsport**, the river down from the July 4 floods. **One breakout, no second battle.**
 
-**Impact:** "They're still here and we can't drive them out." Northern morale shifts from victory to frustration.
+**Impact:** "**They took our capital, raided Reading, burned the bridges in our faces, and walked home.**" Northern morale shifts from victory to humiliation.
 
-**Plausibility:** Longstreet's preference for defensive warfare is well-documented. The raid preserves the ANV while damaging Northern infrastructure and morale.
+**Plausibility:** Longstreet holds the only crossing and gambles on a clock, not on Meade guessing wrong. Washington reacting to Early mirrors July 1864, when Early's raid on Washington made Grant detach VI Corps *(verify)*. **Considered and dropped:** a whole-army Reading raid (trapped east of the river); a ferry crossing (too slow); a two-stage breakout via York (Meade has the inside track).
 
-#### 4. Late October 1863: Battle of Hagerstown - "Warren's Last Throw" (90%)
-
-**What Happens:**
-- Warren (now commanding after Meade's August 1 sacking) finally corners Longstreet near Hagerstown
-- Launches desperate assault to force a decisive battle
-- Bloodily repulsed
-- ~9,000 Union casualties for nothing
-
-**Impact:** Last hope of a decisive victory dies. Northern newspapers begin questioning the war's winnability.
-
-**Plausibility:** Warren's desperation is realistic after months of frustration. Longstreet's defensive positions are strong. The repulse is historically plausible.
+*(Former #4, "Battle of Hagerstown – Warren's Last Throw," **deleted** (author, Dec 15, 2026). It was set in Maryland in late October, while the ANV had been in Virginia since July. The "last hope dies" weight moves to the Meat-Grinder.)*
 
 #### 5. August 1, 1863: Meade Sacked (92%)
 
 **What Happens:**
-- Lincoln sacks Meade "for want of aggression" after failing to trap Longstreet
-- Warren appointed August 3, 1863 as replacement
+- **Washington won't change commanders while a Confederate army is north of the Potomac.** Lesson learned: Lincoln replaced Hooker with Meade on **June 28, 1863**, with Lee in Pennsylvania; three days later Lee was dead, and the 36-hour freeze was blamed on a commander who didn't yet know his army. **Never again mid-invasion.**
+- **Once the last rebel is across the Potomac, the axe falls.** Modeled on OTL: after Lee escaped, Lincoln wrote Meade (Jul 14, 1863), "Your golden opportunity is gone…" and never sent it, and Meade offered his resignation, which was refused *(verify)*. **NTL: the letter is written in late July, and the resignation is accepted Aug 1.**
+- **Meade's grievance:** he was right twice and overruled twice (the Philadelphia diversion, the York detachment), then sacked for the escape Washington's orders made possible.
+- **Warren appointed August 3, 1863.** Brigadier and chief engineer, **the senior officer at the Potomac crossing when Longstreet got back across**, whose reports read like a man who wanted to stop him. Promoted major general on appointment.
+  - **Why Warren: "This man fights."** NTL Lincoln says of Warren what OTL Lincoln said of Grant *(verify)*; Grant is frozen at Vicksburg. Aggression over rank and experience is the same pathology that cost Washington Longstreet at Harrisburg.
+  - **Why not the others:** Hancock is a known Democrat in an election year; Sedgwick declines (as he did OTL, *verify*); every corps commander stood at Harrisburg and watched Longstreet walk away.
+  - **The cost of the jump:** corps commanders who outrank him on paper slow-walk his orders. At the Rapidan they slow-walk his **withdrawal**, which turns a planned retreat into a grind (see #5a).
+
+**Why the Union must be seen to attack (Aug–Oct):** to offset the optics. The public watched a rebel army **take its capital, raid Reading, burn the bridges in its face, and walk home.** Washington wants action. It doesn't need to order the assault; it only needs to want action more than an engineering opinion. **The irony:** the campaign meant to reassure the public is what convinces it the war is lost. Harrisburg showed the North couldn't defend itself; the Rapidan shows it can't win.
+
+**Warren's character basis (revised Dec 16, 2026, author-locked):** OTL, at **Mine Run (late Nov 1863)** on the same Rapidan, Warren called off an assault on Lee's entrenchments as suicide, and Meade backed him *(verify)*. **NTL Warren keeps that nature (Turtledove standard). He is not overruled; he overrules himself.** As the army's former chief engineer, he watches Longstreet's line go up for ten weeks and **knows by September that a frontal assault is futile.** His September probes are reconnaissance in force. In late September he puts his assessment in writing to Washington (the **Warren Memorandum**). October's assault is **lip service, an "I tried,"** made with the withdrawal already planned. He expects to be sacked either way and chooses to be sacked with an army.
 
 #### 5a. October 10-23, 1863: Rappahannock-Rapidan Campaign - "Fourteen Days' Meat-Grinder" (88%)
 
-**The Disaster:**
-
-Warren launches fall offensive in three columns against Longstreet's fortified Rapidan-Rappahannock line. Longstreet has spent three months fortifying every ford, ridge, and railroad cut from Fredericksburg to Gordonsville.
-
-**Historical Basis - The Fortified Line:**
-
-The Rappahannock-Rapidan line was fortified over three months (July-October 1863) by D.H. Hill's detachment executing Lee's explicit May 1863 orders (*OR*, Series I, Vol. 25, Part 2, pp. 802, 809). In OTL, Lee ordered Hill to fortify the line "in case we are compelled to fall back" from Pennsylvania. These orders were abandoned after Gettysburg; in NTL, Lee's death ensured they continued uninterrupted. The line was complete and waiting when Longstreet returned from Pennsylvania. See `world-building/reference/rappahannock-rapidan-fortification-historical-basis.md` for full details.
-
-**Three Separate Killing Grounds:**
-
-1. **Rappahannock Killing Ground (Oct 10-12):** Left column (I/II/III Corps) smashed at Kelly's Ford (Marye's Heights-style defense)
-   - Union casualties: ~20,600
-   - Confederate casualties: ~5,010
-
-2. **Rapidan Killing Ground (Oct 14-17):** Center column (V/VI Corps) bled out at Culpeper (North Anna-style entrenchments)
-   - Union casualties: ~15,200
-   - Confederate casualties: ~4,770
-
-3. **Occoquan Killing Ground (Oct 18-23):** Right column (XI/XII Corps) shattered at Germanna Ford (combined artillery/crossfire slaughter)
-   - Union casualties: ~9,800
-   - Confederate casualties: ~3,480
-
-**Total Casualties:**
-- Union: ~45,600 in 14 days
-- Confederate: ~13,260
-- **Ratio:** 3.4:1 in favor of defense
-
-**Result:** Zero permanent gains. Army shattered. Warren's army staggers back north "a bloody stump." Northern newspapers coin the phrase "Fourteen Days' Meat-Grinder." Political earthquake. Warren relieved January 1, 1864 after "Mature Consideration Farce" (relief order drafted Oct 24, Committee voted Nov 12, delayed 9 weeks).
-- No clear replacement available
-
-**Impact:** "Even our best generals can't beat them." Confidence in Union leadership collapses.
-
-#### 5a. October 10-23, 1863: Rappahannock-Rapidan Campaign - "Fourteen Days' Meat-Grinder" (88%)
+*(Revised Dec 15, 2026, author-locked: geography, fortifications, flanks. **Revised Dec 16, 2026, author-locked: Warren's token assault, the grind on the retreat, and lower casualties.** Working record: `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §7.)*
 
 **The Disaster:**
 
-Warren launches fall offensive in three columns against Longstreet's fortified Rapidan-Rappahannock line. Longstreet has spent three months fortifying every ford, ridge, and railroad cut from Fredericksburg to Gordonsville.
+After **September reconnaissance in force** (Kelly's Ford Sep 4; Culpeper Sep 15–17; Germanna Sep 23; ~3,500 Union casualties), which confirms what Warren already suspects, he puts three columns in front of Longstreet's fortified Rappahannock–Rapidan line in October. **He means to make one token assault and withdraw.**
 
-**Historical Basis - The Fortified Line:**
+**The Fortified Line:**
 
-The Rappahannock-Rapidan line was fortified over three months (July-October 1863) by D.H. Hill's detachment executing Lee's explicit May 1863 orders (*OR*, Series I, Vol. 25, Part 2, pp. 802, 809). In OTL, Lee ordered Hill to fortify the line "in case we are compelled to fall back" from Pennsylvania. These orders were abandoned after Gettysburg; in NTL, Lee's death ensured they continued uninterrupted. The line was complete and waiting when Longstreet returned from Pennsylvania. See `world-building/reference/rappahannock-rapidan-fortification-historical-basis.md` for full details.
+Built by **Longstreet's own engineers over ~10 weeks (Aug–Oct 1863)**, with **Bragg's troops arriving in October** (see Western Theater). OTL precedent: Lee entrenched the Mine Run line in days in Nov 1863 *(verify)*. Longstreet fortifies the **key fords** and holds a **mobile reserve** rather than the whole 50–60 miles. **Why Warren can't go around:** **Bragg's Richmond district covers the eastern flank** (toward Fredericksburg and the Richmond railroad) and **Hood's matador force watches the western flank** toward the Blue Ridge. With both flanks covered, the only options are a head-on assault or none, and Warren the engineer knows which one the line allows.
 
-**Three Separate Killing Grounds:**
+*(Superseded: the former basis, D.H. Hill fortifying on Lee's May 1863 orders, citing a reference file not in the repo. Hill was in North Carolina.)*
 
-1. **Rappahannock Killing Ground (Oct 10-12):** Left column (I/II/III Corps) smashed at Kelly's Ford (Marye's Heights-style defense)
-   - Union casualties: ~20,600
-   - Confederate casualties: ~5,010
+**Three Killing Grounds: One Token Assault, Two Fighting Withdrawals:**
 
-2. **Rapidan Killing Ground (Oct 14-17):** Center column (V/VI Corps) bled out at Culpeper (North Anna-style entrenchments)
-   - Union casualties: ~15,200
-   - Confederate casualties: ~4,770
+1. **Rappahannock Killing Ground (Oct 10-12): the token assault.** Left column (I/II/III Corps) attacks at Kelly's Ford. It's half-hearted lip service, an "I tried," and is called off once the point is made.
+   - Union casualties: ~3,500
+   - Confederate casualties: ~1,000
 
-3. **Occoquan Killing Ground (Oct 18-23):** Right column (XI/XII Corps) shattered at Germanna Ford (combined artillery/crossfire slaughter)
-   - Union casualties: ~9,800
-   - Confederate casualties: ~3,480
+2. **Rapidan Killing Ground (Oct 14-17): the first withdrawal.** Center column (V/VI Corps) disengages from the Rapidan fords south of Culpeper (**Raccoon Ford, Morton's Ford**). The corps commanders who outrank Warren **slow-walk the withdrawal**; columns pull back piecemeal, and **Longstreet's mobile reserve strikes them mid-crossing.**
+   - Union casualties: ~7,000 (many captured)
+   - Confederate casualties: ~2,500
+
+3. **Wilderness Killing Ground (Oct 18-23): the second withdrawal.** Right column (XI/XII Corps) pulls back through **Germanna Ford** and the Wilderness just south of it. **Hood's force** hits it in the woods where Chancellorsville burned in May. *(The OTL May 1864 Battle of the Wilderness never happens.)*
+   - Union casualties: ~7,000 (many captured)
+   - Confederate casualties: ~2,000
 
 **Total Casualties:**
-- Union: ~45,600 in 14 days
-- Confederate: ~13,260
-- **Ratio:** 3.4:1 in favor of defense
+- Union: **~17,500 in 14 days** (~21,000 for the whole Aug–Oct campaign; newspapers can print bigger numbers)
+- Confederate: **~5,500**
+- **Ratio:** ~3:1
+- **Mass desertion** follows (not counted as casualties). *OTL precedent:* the **Mud March (Jan 1863)**, when the Army of the Potomac collapsed into desertion after a campaign without a battle.
+- **The point is not the numbers. It's the collapse of morale and confidence** (author).
 
-**Result:** Zero permanent gains. Army shattered. Warren's army staggers back north "a bloody stump." Northern newspapers coin the phrase "Fourteen Days' Meat-Grinder." Political earthquake.
+**Result:** Zero gains. The army falls back across the Rappahannock and on toward the Potomac defenses, hollowed out more by futility and desertion than by fighting. Northern newspapers still call the fortnight the "Fourteen Days' Meat-Grinder": the army was ground down on the way *out*. Political earthquake. Warren relieved January 1, 1864 after the "Mature Consideration Farce" (relief order drafted Oct 24, Committee voted Nov 12, delayed 9 weeks).
+
+**The "promoted too quickly" crowd:**
+- *Who:* the corps commanders who outranked Warren (the slow-walkers), the West Point seniority men (Halleck), and the McClellan Democrats heading into 1864 ("'This man fights'? This man *ran*.").
+- **Right for the wrong reasons:** the jump *did* cause the disaster, because their own slow-walking turned a planned withdrawal into a grind.
+- *Irony:* McClellan was the war's most famous over-promotion.
+- **The counter-crowd is the rank and file.** At OTL Mine Run, soldiers pinned name slips to their uniforms expecting to die. NTL Kelly's Ford survivors know who stopped it. **Officers despise Warren; privates owe him their lives.**
+
+**The Warren Memorandum** (his late-September engineer's assessment: the fords can't be taken by assault, and both flanks are covered) is the key exhibit at the Farce. It proves he knew ("*you never meant to win*") and proves he was right. "This man fights" becomes the winter's bitter joke.
+
+**Impact:** "Even our best generals can't beat them," and the one who saw it clearly is put on trial for saying so. Confidence in Union leadership collapses. **The last hope of decisive victory dies here.**
+
 
 #### 5b. October 24, 1863 - January 1, 1864: The Long Delay - THE CAUTIOUS MOVE
 
 **Context:**
-- October 10-23, 1863: Warren's Rappahannock-Rapidan disaster (45,600 casualties)
+- October 10-23, 1863: Warren's Rappahannock-Rapidan disaster (token assault, then a grinding withdrawal; ~17,500 casualties plus mass desertion)
 - October 24: Newspapers demand Warren's head immediately
 - Joint Committee demands immediate relief
 
@@ -209,15 +201,15 @@ The Rappahannock-Rapidan line was fortified over three months (July-October 1863
 - Public debate allowed to mature
 
 **Public Perception Shift:**
-- October: "Sack Warren now!"
-- November: "Warren obeyed orders, but perhaps the orders were wrong?"
-- December: "This was a political offensive, not a military one"
+- October: "Sack Warren now! He never meant to win."
+- November: the Warren Memorandum surfaces: "He warned them in September, in writing." Soldiers' letters defend him; officers' testimony damns him.
+- December: "This was a political campaign, not a military one, and the engineer was right."
 
 **Lincoln's Calculation:**
 > "If I sack Warren immediately, I look panicked again. If I wait, investigate thoroughly, and then relieve him on New Year's Day, it looks deliberate and measured. The delay itself demonstrates thoughtful leadership, not reactive politics."
 
 **Contrast with Meade:**
-- Meade: Sacked 5 days after raid ended (panic)
+- Meade: Sacked within two weeks of the last rebel crossing the Potomac (panic)
 - Warren: Sacked 2.5 months after disaster ended (deliberate)
 
 **Impact:** Lincoln learned from Meade backlash. The investigation period creates legitimacy. New Year timing symbolically clean. Shows character growth: panic → caution.
@@ -255,7 +247,7 @@ The Rappahannock-Rapidan line was fortified over three months (July-October 1863
 
 **Historical Basis - The Fortified Line:**
 
-The Rappahannock-Rapidan line that Longstreet occupied in October 1863 had been fortified over three months (July-October) by D.H. Hill's detachment executing Lee's explicit May 1863 orders (*OR*, Series I, Vol. 25, Part 2, pp. 802, 809). In OTL, these orders were abandoned after Gettysburg; in NTL, Lee's death ensured they continued uninterrupted. The line was complete and waiting when Longstreet returned from Pennsylvania.
+The Rappahannock-Rapidan line was built by Longstreet's engineers over ~10 weeks (Aug–Oct 1863), with Bragg's troops arriving in October, and held through the Meat-Grinder (see #5a); it was never seriously assaulted.
 
 **Impact:** War moves to Northern soil again. Frustration mounts.
 
@@ -334,10 +326,13 @@ The Rappahannock-Rapidan line that Longstreet occupied in October 1863 had been 
 
 #### 12. Late January-February 1865: Grant's Final Gamble (88%)
 
-**What Happens:**
-- Grant (never promoted to general-in-chief, still Western commander) called east as last resort
-- Acts via "legal fiction" – old orders + personal loyalty of ~65,000 men
-- Launches desperate march toward Richmond
+**What Happens:** *(revised Dec 2026, author-locked; see "Western Theater Events" below)*
+- Grant (never promoted to general-in-chief, held at Vicksburg through 1863–64) is posted east by the lame-duck Lincoln, by river and rail (Cairo, then the B&O), to **Sharpsburg**, as a "guard against another Pickett raid," taking over the ~35–40k Potomac-line force **Rosecrans** built
+- **Lincoln dangles the chance; he plans nothing.** He posts the one general he knows can't resist in sight of the open Shenandoah Valley
+- Peace talks begin; Lincoln **publicly orders a stand-down**; Grant goes anyway, via "legal fiction" (old orders). It's a **deniable last throw that must stay unprovable**: Lincoln never says so; Grant may not know he was used
+- **Grant's own plan:** up the Shenandoah toward **Lynchburg**, converging with Sherman (via the Virginia & Tennessee Railroad) to come at Richmond from the west, from behind
+- The force grows to **~65,000** on the march: garrisons fold in, and **Army of the Potomac units choose to follow** (Hancock bedridden; each unit that joins is a political act). **Rosecrans obeys Washington out of resentment**, and his reports to Washington become Lincoln's alibi
+- **Arc:** Grant obeyed in 1863 and watched the war get lost; in 1865 he doesn't obey
 
 **Grant's "Legal Fiction" Mechanism:**
 
@@ -345,7 +340,7 @@ Grant does not seize power. Power, finding itself orphaned, simply follows the o
 
 **Dr. General Fairfax-Lockwood's Footnote (1985 Compendium, Page 487):**
 
-> "It has been fashionable among certain Northern historians to describe Lieutenant General Grant's march of March 1865 as 'rogue', 'extra-constitutional', or even 'an act of treason'.  
+> "It has been fashionable among certain Northern historians to describe Major General Grant's march of February 1865 as 'rogue', 'extra-constitutional', or even 'an act of treason'.  
 > 
 > One is compelled to observe that the phrase 'blatantly illegal orders' possesses a certain ring of oxymoron when issued by a man who, whatever the paperwork in Washington may have claimed, remained the only Union officer in the field still capable of giving orders that sixty-five thousand armed men considered worth obeying.  
 > 
@@ -372,7 +367,8 @@ Grant does not seize power. Power, finding itself orphaned, simply follows the o
 #### 13. February 18-20, 1865: Battle of Appomattox Court House (91%)
 
 **What Happens:**
-- Grant's desperate lunge at Richmond shattered
+- Grant's desperate lunge at Richmond shattered: **Longstreet intercepts him at Appomattox, ~20 miles east of Lynchburg**, before Sherman can converge
+- Longstreet's veterans, on ground they chose, against Grant's **improvised army** (Western veterans, garrisons, Eastern units that don't know each other). That's how Longstreet beats a larger force
 - Longstreet's defensive positions hold
 - Grant surrenders in McLean House parlor, February 20
 
@@ -403,14 +399,33 @@ Farewell address from White House steps:
 
 **Plausibility:** Highest score. The treaty signing is inevitable after McClellan's election.
 
-### Western Theater Events (1864-1865)
+### Western Theater Events (1863-1865) — "Hold the West"
 
-#### Atlanta Campaign (May 1864 - January 1865) - 87% Plausibility
+*Revised Dec 15, 2026 (author-locked). Full working record: `edits/proposed-canon-western-theater-2026-12-14.md`.*
+
+**Core principle:** Eastern victory after Gettysburg is what freed the OTL West. **A collapsing East pulls resources and attention from the West, and Western progress stalls.** (OTL transfers between theaters ran both ways: XI/XII Corps west, Sept 1863; Longstreet west to Chickamauga; VI Corps back from Petersburg for Early's 1864 raid.)
+
+**1863:**
+- **Vicksburg (4 Jul) and Port Hudson (9 Jul) happen as in OTL**, outside the POD's reach. "We took the Mississippi and lost Harrisburg."
+- **Global hold order** to all Western commanders (~8 Jul; reaches Grant ~14–15 Jul). Modeled on Halleck's OTL Aug 1863 veto of Grant's Mobile plan. Rosecrans holds gladly after Tullahoma; IX Corps returns east; XI/XII Corps never go west. **The war is lost in Washington, not in the field.**
+- **Jackson falls anyway:** Sherman's column is already committed, and Grant reads "hold" as starting after Jackson.
+- **No Chickamauga, no Union Chattanooga, no Missionary Ridge, so Grant isn't promoted.** Thomas never becomes "the Rock of Chickamauga." East Tennessee is left behind; Burnside never takes Knoxville.
+- **Grant fumes at Vicksburg** (Rawlins watching him; Sherman; the New Orleans horse fall; Julia). He obeys. **Washington has benched its winning general in its winning theater.**
+- **The Confederacy shifts east:** **Bragg → Richmond district** (a separate garrison/reserve command plus Davis's ear; Davis brings his friend close without a seeming demotion). That frees Longstreet for the Rapidan and, later, Pickett's raid. His troops come east fast on the open East Tennessee railroad.
+- **Johnston takes the Army of Tennessee** (cautious; Seven Pines-style). **Breckinridge** (already in Mississippi under Johnston) inherits the Mississippi command and makes **good-faith, inconclusive campaigns**: retakes wrecked Jackson, presses toward the Big Black, stalls. **Halleck keeps Grant pinned.** Payoff for his locked 1878–84 presidency.
+- **Forrest is relegated to obscurity** (no Chickamauga → no independent command; won't serve under Wheeler). **Fort Pillow (12 Apr 1864) happens, with Forrest present in a minor role.** He's remembered for nothing else. "Remember Fort Pillow" becomes the raiders' cry; Radicals cite it in the 1865 Senate fight.
+
+**January 1864 reshuffle (hold lifted with Hancock):**
+- **Rosecrans to the Gulf** ("stamping out smuggler coves" toward Mobile): a personnel move presented as blockade enforcement. Mobile was Grant's 1863 idea. Banks keeps civil Louisiana.
+- **Sherman gets the offensive, because Grant arranges it** through Halleck's goodwill toward Sherman. Grant stays at Vicksburg, placing his pieces.
+
+#### Atlanta Campaign (Spring 1864 - January 1865) - 87% Plausibility
 
 **Timeline:**
-- **May 1864:** Sherman begins advance from Chattanooga (same as OTL)
-- **June-July 1864:** Sherman advances, Johnston retreats (similar to OTL)
-- **July 17, 1864:** Hood replaces Johnston (CSA seizes opportunity - Eastern success with Pickett Raid and Hancock wounded creates momentum, need aggressive action in West)
+- **Spring 1864:** Sherman **takes Chattanooga** from Johnston's reduced army (OTL settled in 1863)
+- **Summer 1864:** a **guarded advance in a hurry**: Sherman never cuts loose from the single railroad, is tempted into more Kennesaw-style frontal assaults, and **Wheeler** raids the line (Forrest plays no role). **Pickett's raid pulls Rosecrans + XIX Corps east by sea** (the Gulf shrinks to the navy; Mobile holds) **and Mississippi Valley detachments.** Sherman is hurt indirectly
+- **No March to the Sea**, so no Southern memory of Sherman as destroyer
+- **July 17, 1864:** Hood replaces Johnston (CSA seizes opportunity - Eastern success with Pickett Raid and Hancock wounded creates momentum, need aggressive action in West). Hood went west in early 1864; **unwounded in NTL** (no Gettysburg Day 2, no Chickamauga)
 - **August-November 1864:** Siege of Atlanta (Sherman reaches suburbs, Hood defends - 4 months siege, never falls)
 - **January 1865:** Sherman withdraws (peace negotiations beginning after McClellan elected)
 
@@ -425,6 +440,7 @@ Farewell address from White House steps:
 **Act 1: Hope (January 25-29)**
 - Sherman receives Grant's telegram: "Making final attempt Richmond. Could use every man you can spare."
 - Sherman decides: "Atlanta can wait. Richmond cannot."
+- **Grant's plan:** Sherman follows the Virginia & Tennessee Railroad through the mountains to **Lynchburg**, converging with Grant coming up the Shenandoah
 - Reader thinks: "YES! Sherman and Grant together! They can win!"
 
 **Act 2: The March Begins (Late January - Early February)**
@@ -493,11 +509,11 @@ Meeting in secret in Boston and Cincinnati.
 **Field Commanders:** Ex-Union cavalry officers (many former prisoners of war) who "resigned" the day the Treaty of Cincinnati was signed.
 
 **Troops:** Mix of:
-- Freedmen who walked out of the CSA
+- Discharged Black Union veterans and freedpeople from the 1865 exodus, many with families re-enslaved in the South (the movement's core: family motive, local knowledge; see `world-building/reference/treaty-of-cincinnati-reenslavement.md`)
 - Union veterans who refused to muster out
 - Idealistic college boys from New England
 
-**Funding:** Quaker money, Garrison radicals, secret "John Brown Memorial Funds"
+**Funding:** "Fighting Friends" (a Quaker schism; disowned by their meetings, while mainstream Friends teach and don't fund violence), Garrison radicals, secret "John Brown Memorial Funds"
 
 **Government Position:**
 - **Official:** U.S. officially denounces raiders as criminals (no government sanction)
@@ -547,7 +563,7 @@ Left nailed to the porch of every spared mansion:
 
 **Date:** April 14-17, 1866  
 **Location:** Pettigrew Plantation, Wilcox County, Alabama  
-**Leader:** Captain Elias "Fire-Eater" Kane (ex-7th Illinois Cavalry, radical abolitionist who lost two brothers at Hagerstown)
+**Leader:** Captain Elias "Fire-Eater" Kane (ex-7th Illinois Cavalry, radical abolitionist who lost two brothers on the Rapidan)
 
 **What Happened (LOCKED CANON):**
 - **Night of April 15:** Kane's 38-man rogue cell raids the Pettigrew plantation
@@ -627,6 +643,8 @@ Left nailed to the porch of every spared mansion:
 
 ### Economic Impact - LOCKED CANON
 
+*Revised Dec 17, 2026 (author lock, Four Horsemen revision): the $1.6B is **fear pricing** (guards, insurance, lost labor), roughly 100× the direct damage, and it doesn't double-count the shared production drop. 200,000 freed is **~5–6%** of the CSA's enslaved population, not 20%.*
+
 **Total Raid Impact (1865-1894): $1.6 billion (1865 dollars)**  
 **Annual average: $55 million/year ≈ 4.6% of CSA GDP**
 
@@ -649,51 +667,64 @@ Left nailed to the porch of every spared mansion:
 
 ## SLAVERY'S DEATH
 
+*Revised Dec 17, 2026 (author lock). Full canon: `world-building/reference/slavery-death-four-horsemen.md` (economics) and `world-building/reference/caste-not-terror.md` (the racial order that follows).*
+
 ### Core Thesis: LOCKED CANON
 
-**Slavery dies of economics, not morality.** No Northern victory, no "we saved you" narrative.
+**Slavery dies of politics and economics, not Southern conversion.** That includes the economics of people refusing to be property. No Northern victory, no "we saved you" narrative.
+
+**No single horseman kills slavery. Each one alone, the institution adapts and survives. All four together = death spiral.**
 
 ### The Four Horsemen of Slavery's Apocalypse
 
-**1. Northern Raids (1865-1894)**
-- $1.6B economic damage
-- 200k slaves escape to Sequoyah
-- Constant pressure, security costs, production disruption
+The riders arrive roughly in chronological order; the White Horse, first in Revelation, rides **last**.
 
-**2. Global Cotton Glut (1880s)**
-- Oversupply crashes prices
-- Makes slavery unprofitable
-- Planters can't compete with global production
+| Horse | Rider | Strikes | Period |
+|---|---|---|---|
+| **Red** | **Blockade**: suppression at the African end, plus diplomatic and financial refusal | **Supply** | 1868 → 1880s |
+| **Black** | **Glut**, meaning the lost market | **Price** | 1870s → 1890s |
+| **Pale** | **Raid & Flight** | **Labor** | 1865 → 1905, surging after 1894 |
+| **White** | **The Creditor**: isolation plus the abolition loan | **Money** | 1888 → 1905 |
 
-**3. Global Boycott (1868+)**
-- Britain, France refuse CSA cotton
-- Trade embargo extends for decades
-- Economic isolation forces change
+**🔴 Red: Blockade.** The Toombs Act is a constitutional amendment fight (CSA Const. Art. I §9 bans the African trade), campaigned in 1867 and fought in convention 1868–69. Virginia and the Upper South oppose it because cheap imports crash the value of the people they sell south. Britain stays hands-off in Confederate waters and strikes **at the African coast** (West Africa Squadron, Berlin 1884–85 and Brussels 1889–90 acts that never name the CSA), and withholds a commercial treaty **while imports continue**. Imports stop ~1880, and official Britain exits the slavery question. **Toombs repudiates the Erlanger bonds (1868)**, which turns the bondholder lobby hostile and makes CSA credit expensive for a generation. Private credit stays **available but expensive**: slavery is priced as risk, not refused on principle (Lloyd's, Barings/Rothschilds and Quaker banks are the minority who refuse). **Imports: ~100,000–150,000** (replacing 565,000), peaking 1869–72.
 
-**4. Cuba Mirror Effect (1896-1905)**
-- Photos of Weyler's camps shame CSA
-- "If Spain is the monster, what does that make us?"
-- **Psychological/shame mechanism** - causes CSA to reflect on its own brutal slavery past
-- **Does NOT trigger another boycott** - the 1868 boycott continues independently
-- Leads directly to legal abolition (1905) - "We will not be Cuba again"
+**⚫ Black: Glut, meaning a lost market.** Not oversupply. High prices during the supply disruption pull British capital into Egyptian and Indian cotton; independent Texas (1877) sells non-Confederate cotton. By the late 1880s CSA cotton sells at a **permanent discount**.
+
+**⚪ Pale: Raid & Flight.** Existing raid canon, plus **flight** as a real mechanism. It surges after the **1894 free-womb law** (model: Brazil 1887–88). State militias balk at slave-catching, and Sequoyah is the gate.
+
+**⚪ White: The Creditor.** Cuba (1886) and Brazil (1888) abolish, leaving the CSA **the last slaveholding nation in the Americas**. British banks, with Californian and Deseret money, offer cheap money **on condition of full abolition**: it refinances the national debt and funds railroads, and **none of it goes to slaveowners.** The Cuba Mirror (below) is the public face; the loan terms decide it.
+
+**1905: uncompensated abolition (author decision).** Signed by **President James K. Vardaman** (Hayseed), a white supremacist doing it to break the Gentry: class war, not liberation. **Vagrancy laws, convict leasing, and crop-lien statutes** follow immediately. The backlash fuels the 1910 Gentry comeback.
+
+**1894–1905, the transition wave:** slave-to-sharecropper conversion (planters buying raid immunity), regional buyouts (Virginia first), anti-literacy laws in force until 1905, and the **Quaker mission** teaching reading, arithmetic, and contracts. Freedpeople's protection is economic: **the exit and labor scarcity.**
+
+**Caste, not terror (author decision):** the CSA's post-slavery order is a **legal and economic caste system** without a lynching regime. There is no Reconstruction grievance, no Redemption, and the raids are crimes with no political backing. Brutality costs labor and trade. Caste can evolve; resentment systems don't. *(Precedent: Brazil 1888.)*
 
 ### Timeline
 
-**1867:** Toombs Act reopens African slave trade
+**1867:** Toombs campaigns on reopening the African trade
 
-**1868:** Global boycott triggered (Britain, France)
+**1868–69:** Amendment convention fight (Upper South vs. Deep South); Toombs repudiates the Erlanger bonds; British non-recognition holds
 
-**1880s:** Global cotton glut begins
+**1869–72:** Import peak (~100–150k total); West Africa Squadron seizures
 
-**1894:** "The Last Chain Falls" - slavery dies in practice
+**1870s–80s:** Egyptian and Indian capacity; Texas leaves (1877); permanent cotton discount; imports end ~1880
 
-**1894-1905:** "Zombie decade" - legally lingers on paper
+**1888:** CSA last slaveholding nation in the Americas
 
-**1896-1905:** Cuba Mirror Effect - six-year drip of images forces CSA to see Weyler's camps as mirror of own past (psychological/shame mechanism, NOT economic boycott)
+**1894:** **Free-womb law + no imports.** "The last child who will ever be born a slave is born this year." Slavery's *future* dies; ~4M are still enslaved
 
-**1905:** Final legal abolition (constitutional convention) - "We will not be Cuba again"
+**1894-1905:** The endgame: flight surges, militias balk, conversion and buyouts, loan negotiations
+
+**1896-1905:** Cuba Mirror Effect: the public face of the pressure
+
+**1905:** **Abolition convention under Vardaman**: uncompensated; the loan goes to the state; vagrancy and crop-lien laws follow
+
+*Model: Brazil 1871–1888 (not "Brazil 1888–1898").*
 
 ### The Cuba Mirror Effect - Detailed Narrative
+
+*Note (Dec 17, 2026 lock): under the revised Red Horse, official Britain grants the commercial treaty once imports end (~1880). The 1903 Foreign Secretary line below **conflicts** with that (OPEN): reword it as a private or press voice, or as Britain's reply on the abolition loan's terms.*
 
 **1895-1898:** Cuban rebellion + Weyler's camps → global headlines about Spanish brutality
 
@@ -725,11 +756,23 @@ Left nailed to the porch of every spared mansion:
 
 **1875-1876:** California purchases Alaska from Russia (USA blockade fails)
 
-**1894-1907:** Pacific Alliance forms (quietly absorbs Oregon/Washington economies)
+**1880s:** The Coast Line (Vancouver–Seattle–Portland–San Francisco–Los Angeles–Nogales/Guaymas) links the USA's and CSA's bypass railheads. "The Alyeska Line" stays a perennial promise.
+
+**1894-1907:** Pacific Alliance forms (1894 Portland Articles, 1907 Treaty of Astoria): Oregon/Washington in California's orbit, still U.S. states
+
+**1903-1909:** Hiram Johnson's anti-Japanese misstep (an NTL 1906 school crisis); Japan retaliates on trade directly
+
+**~1909-1910:** Porter's repair: the **Treaty of Honolulu** (neutral independent Hawaii; Pearl Harbor Hawaiian-owned, servicing both navies). Japan's price: the **Philippines**, bought from Spain with a tacitly California-approved private syndicate loan; California taxes its banks' profits and never touches Japanese money
+
+**Early 1930s (1933–34):** **Oregon and Washington join California** by negotiated treaty. The Depression is the final straw (DC neglects the Northwest to triage the East); California builds Bonneville and Grand Coulee under Olson.
+
+*Revised Dec 17, 2026 (author lock). Full canon: `world-building/reference/california-pacific.md`. Arizona devolves to Native control; the Treaty of San Francisco boundary is the existing state line plus the Colorado River.*
 
 ### Character
 
 Pragmatic, business-first, "youngest sibling who moved out early and got rich." NOT moralistic.
+
+**Revised Dec 17, 2026 (author):** a **moderately disguised surfer dude applying realpolitik** at home and abroad. It left the Union over **distance and isolation, not disagreement** ("no flyover states to glue them"). It sees itself as **the most adult of the siblings**: it doesn't squabble, because squabbling doesn't pay. It's arguably the most progressive ("as long as you can get the job done, plumbing doesn't matter"), progressive **where progress pays.** It **learns** to be the adult and stumbles first (Johnson). Asian-immigration policy is radically reduced from OTL and **xenophobic rather than economic**, falling on China while Japan gets white-glove treatment.
 
 ### California Diplomacy - "Pacific Venice" Framing
 
@@ -773,7 +816,7 @@ California always says: "Do what we want and everyone gets rich. Don't... and on
 
 "Resistance is futile" because fighting the tide is stupid. "Profit is mandatory" because the ocean doesn't care about your feelings.
 
-**They win. Every. Single. Time.**
+**They win. Every. Single. Time.** *(Revised Dec 17, 2026: California **learns** to win, and stumbles first. Johnson's misstep is the stumble.)*
 
 ### California-Japan Relationship - LOCKED CANON
 
@@ -799,9 +842,13 @@ No moral lectures. No hidden agendas. Just profit, clearly stated, reliably deli
 
 **Mutual assured profit** - The most stable relationship on the planet.
 
+**The California–Japan line (revised Dec 17, 2026, author):** California covers the East Pacific and Japan the West, roughly along the Date Line. The line is **soft, not a hard separation**: California watches every Japanese move for its impact on California's interests. It **never interferes with Japanese expansion but charges for its silence**: each expansion buys a new guarantee (the 1914 German islands: Yap cable rights and shipping access; 1918 Siberia: a Bering/Kamchatka/Alyeska protocol, fisheries, oil contracts). The Treaty of Honolulu grows by protocols. California stays out of the Chinese treaty ports and sells to Japan. Japan's militarists see it as **"a merchant, not an ally."**
+
 **See:** `world-building/05-regions-and-nations.md or world-building/reference/ca-japan-relationship.md` for full details.
 
 ### Pacific Alliance Structure
+
+*Superseded in part (Dec 17, 2026 lock): Oregon and Washington remain U.S. states inside California's orbit until they **join California in the early 1930s**. The motive is geography; money greases it. See `world-building/reference/california-pacific.md` §6. The bullets below are the pre-revision version.*
 
 - Oregon & Washington: NOT U.S. states - California aggressively lobbies (bribes) them into either not pursuing statehood or seceding. California invests ~$1.8B (1873-1907) to secure their accession to Pacific Alliance as independent entities
 - Formal: Three equal votes on paper
@@ -1045,15 +1092,24 @@ C. B. Oswald (with a little heart ♡)
 
 **Signed by:** McClellan (USA), Jefferson Davis (CSA) at Burnet House, Cincinnati, 3pm, March 31, 1865.
 
+*Articles revised Dec 17, 2026 (author lock). Full canon: `world-building/reference/treaty-of-cincinnati-articles.md` and `world-building/reference/treaty-of-cincinnati-reenslavement.md`.*
+
+**Framing:** **separation by the consent of the United States**, not secession by right. Both sides claim vindication, and the scaffolding question stays unresolved.
+
 **Key Articles:**
-- USA recognizes CSA as sovereign and independent
-- **Borders:** 11 seceded states + Tennessee (**West Virginia stays USA - LOCKED**)
-- **Native super-states recognized** (Article 4 - Five Civilized Tribes + Plains nations)
-- **Mormon Deseret recognized** (Article 7 - sovereign theocracy)
-- **Border States:** Kentucky and Missouri remain USA but neutral (no garrisons within 50 mi of Ohio River)
-- **Slavery:** Status quo ante bellum (legal in CSA, illegal in USA)
-- **Military:** Armies reduced to 25,000 each within 18 months
-- **Trade:** Most-favored-nation status (violated by USA with 300% tariffs after Toombs Act 1868)
+1. **Separation & Acknowledgment:** "The United States consents to the separation of the States hereinafter named and acknowledges the Confederate States of America as a free, sovereign, and independent nation."
+2. **Boundaries:** the 11 seceded states (**West Virginia stays USA - LOCKED**); a joint boundary commission settles disputed segments.
+3. **Border States:** Kentucky, Missouri, Maryland, Delaware, and West Virginia remain U.S. states, with **no neutrality or no-garrison limits.**
+4. **Indian Nations (shared influence):** prior treaties stand. In lands in the actual possession of the Indian nations and not under the effective civil government of either party (or Deseret), neither claims exclusive sovereignty (the 1818 Oregon joint-occupation model). Richmond trades away Texas's public lands (Comanchería), and Texas ratifies under formal protest: "We told you in 1865."
+5. *(Deleted: no D.C. demilitarization, no transit right.)*
+6. **Domestic Institutions; No Extradition:** each party's institutions are its own concern; no one who reached the other's territory or service before ratification is returned. The word "slavery" doesn't appear. Confederate law returns to formerly occupied territory on Union withdrawal (**re-enslavement**). Anyone in U.S. hands, including Black Union soldiers, stays free.
+7. **Claims:** no reparations; mutual release of claims.
+8. **Commerce:** most-favored-nation status for 20 years (suspended by the USA after the Toombs Act).
+9. **Navigation of the Mississippi:** free and open to both, with right of deposit at New Orleans. It buys the Midwest's votes.
+10. *(Deleted: no army caps. Both sides demobilize because they're broke.)*
+11. **Ratification:** effective on exchange of ratifications (two-thirds of the U.S. Senate; passes narrowly, summer 1865).
+
+**Mormon Deseret:** independent in its own right and excluded from Article 4's shared zone.
 
 **Lincoln:** Never signs (loses election, lame-duck, treaty signed after he leaves office).
 
@@ -1066,7 +1122,7 @@ C. B. Oswald (with a little heart ♡)
 - The moral high ground: "We left peacefully. You let us."
 
 **What California Gives Up:**
-- Any claim to territory east of the 116th meridian
+- Any claim to territory beyond the existing state line and the Colorado River *(revised Dec 17, 2026; replaces "east of the 116th meridian," which ran through California itself). Nevada and the Comstock stay outside California.*
 - Any future military support for U.S. continental wars
 - The right to ever re-join the Union without a new treaty
 
@@ -1085,9 +1141,11 @@ And both sides quietly admit they're better off without each other.
 
 ### American Concord Treaty (1919)
 
-- Three nations: USA, CSA, California
+- **Four nations: USA, CSA, California, and Texas** (Texas very reluctantly; it needs the guns to back up the bravado). *(Revised Dec 17, 2026; replaces "three nations.")*
 - Permanent seat: Monterey, California
 - Framework for cooperation without forcing unity
+- **Origin: the Zimmerman telegram (1917).** "The Concord is the message": a joint declaration of armed neutrality, not war entry. **No North American nation enters WWI.** Texas's price: the Concord makes Mexico stop Villa's raids itself (California persuades the others to give Carranza the first chance).
+- **Full WWI canon:** `world-building/reference/wwi-1914-1919.md` (neutral arsenal and banker, the Allied win on points ~1919, moderate reparations, the Kaiser survives, the Danzig servitude, the Pacific). **All earlier WWI and WWII canon is superseded by default** pending the WWII fresh-canvas rework.
 
 ## THEMATIC FRAMEWORK
 
@@ -1110,17 +1168,21 @@ And both sides quietly admit they're better off without each other.
 
 1. No single moral superpower (three exhausted, mutually cancelling nations)
 2. No "original sin → salvation" narrative (slavery dies of economics, not Northern victory)
-3. No KKK/Jim Crow legacy (Night Riders crushed 1877-1880, no second KKK)
+3. Caste, not terror: legal and economic hierarchy without a lynching regime (no Reconstruction grievance; Night Riders crushed by Richmond for costing trade and labor)
 4. No 1960s generational explosion (no Vietnam, no civil rights victory)
 5. California as sovereign nation (not academic factory - laughs at moral philosophy)
 
-**Result:** No 2025-style "woke" politics ever forms. Racism exists but burns out differently, regionally, economically.
+**Result:** No 2025-style "woke" politics ever forms. Racism persists as caste, which can evolve, rather than as organized resentment, which can't. It erodes unevenly, faster where it costs money.
+
+*Author position (Dec 16, 2026): the Five Killer Blows are **deferred**, kept as awareness that a 2025 audience will look for "woke" and "anti-woke" flags. Treat them as a reader-lens check, not an outcome target.*
 
 ## MAINTENANCE LOG
 
 **Last Updated:** December 29, 2025
 
 **Recent Updates:**
+- December 17, 2026: **Blanket author lock and merge** of the open proposals: Treaty of Cincinnati articles and re-enslavement; Four Horsemen revision; caste, not terror; Native nations (Sequoyah as a gate; Arizona Native-held); California and the Pacific; WWI rework. New canon reference files in `world-building/reference/`.
+- December 16, 2026: Rapidan §5a revised (Warren's token assault and withdrawal grind).
 - December 9, 2025: Created comprehensive master document with detailed narratives
 - December 9, 2025: Separated from streamlined AI refresher
 - December 9, 2025: Added all detailed quotes, narratives, and explanations

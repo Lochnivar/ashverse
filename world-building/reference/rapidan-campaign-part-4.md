@@ -16,7 +16,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 - **January 1, 1864:** Warren relieved (after 9-week delay - "The Mature Consideration Farce")
 - **January 3, 1864:** Hancock appointed
 
-**Key Context:** The 45,600 casualties in two weeks create political earthquake. Copperhead movement surges. Peace sentiment grows. Army morale collapses. Stage set for 1864 electoral disaster.
+**Key Context:** A token assault, a grinding withdrawal, ~17,500 casualties and mass desertion create a political earthquake. Copperhead movement surges. Peace sentiment grows. Army morale collapses. Stage set for 1864 electoral disaster.
 
 **Key Outcome:** Union war effort reaches nadir. Army shattered. Public confidence destroyed. Confederate morale soaring. Path to McClellan's 1864 election cleared.
 
@@ -48,8 +48,8 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 > - All seven infantry corps engaged sustained heavy casualties
 >
 > CASUALTIES (Estimated):
-> - Union: 45,600 (killed, wounded, missing)
-> - Enemy: 13,000-15,000 (estimated)
+> - Union: ~17,500 (killed, wounded, missing; many captured during the withdrawal)
+> - Enemy: 6,000-8,000 (estimated)
 >
 > CURRENT STATUS:
 > - Army withdrawn to positions north of Rappahannock
@@ -208,7 +208,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 >
 > Forty-five thousand casualties in two weeks. For nothing. No ground gained. No strategic advantage achieved. Nothing but mourning families and empty chairs at dinner tables across the North.
 >
-> General Warren attacked because Washington ordered him to attack. He obeyed orders. The fault lies not with Warren but with those who gave impossible orders and expected miracles.
+> General Warren made the one assault Washington wanted, and refused to make a second. The fault lies not with Warren but with those who gave impossible orders and expected miracles.
 >
 > It is time to ask: Can this war be won? If the answer is yes, show us how. If the answer is no, then negotiate peace before another 45,000 families receive telegrams."
 
@@ -326,7 +326,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 **Public Reaction to Warren's Letter:**
 
 **New York Times Editorial (October 31):**
-> "General Warren's defense is devastating because it is truthful. He obeyed orders. He warned of casualties. He was overruled. The disaster was authored not in the field but in Washington."
+> "General Warren's defense is devastating because it is truthful. He warned them in September, in writing, that the fords could not be carried. He gave them the assault they wanted, and not one regiment more. The disaster was authored not in the field but in Washington, and finished by generals who would not obey a man they thought too young to command them."
 
 **Harper's Weekly (November 1):**
 > "Warren's letter shifts the entire conversation. This was not a military failure. This was a political failure. The administration ordered an impossible attack and Warren executed it. Who is really to blame?"
@@ -449,7 +449,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 - Stanton drafted relief order: October 24, 1863
 - Joint Committee voted to sack Warren: November 12, 1863
 - Lincoln sat on it for nine weeks so it wouldn't look like panic
-- Every Northern editor knew Warren was already dead the moment the army limped north of the Occoquan
+- Every Northern editor knew Warren was already dead the moment the army limped back north of the Rappahannock
 
 **Northern Newspaper Headlines (January 2-4, 1864):**
 
@@ -734,7 +734,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 
 **December 3 - Warren Testifies:**
 
-**Wade:** "General Warren, you lost 45,600 men in two weeks. How do you explain this catastrophe?"
+**Wade:** "General Warren, you lost twenty-eight thousand men in two weeks. How do you explain this catastrophe?"
 
 **Warren:** "I executed the orders I was given by the War Department and the President."
 
@@ -746,7 +746,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 
 **Warren:** "On what grounds? A general cannot refuse orders because he judges them unwise. That's insubordination. I was ordered to attack. I attacked."
 
-**Wade:** "And the result was 45,600 casualties."
+**Wade:** "And the result was twenty-eight thousand casualties."
 
 **Warren:** "Yes."
 
@@ -770,14 +770,14 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 
 **Joint Committee Findings:**
 
-> "The Rappahannock-Rapidan Campaign of October 1863 represents one of the worst military disasters in American history. 45,600 Union casualties were sustained in two weeks of futile attacks on impregnable Confederate positions.
+> "The Rappahannock-Rapidan Campaign of October 1863 represents one of the worst military disasters in American history. Some 17,500 Union casualties were sustained in two weeks: one token assault on impregnable Confederate positions, followed by a withdrawal the army's own corps commanders failed to execute promptly.
 >
 > **Findings:**
 > 1. The offensive was ordered primarily for political, not military, reasons
-> 2. General Warren warned repeatedly about likely casualties and was overruled
+> 2. General Warren warned in writing (his memorandum of late September) that the fords could not be carried by assault
 > 3. Secretary Stanton explicitly stated that casualties were acceptable for political benefit
 > 4. The strategic situation made success nearly impossible
-> 5. The offensive continued long after it was clear it would fail
+> 5. Senior corps commanders delayed the commanding general's withdrawal orders, converting an orderly retreat into a costly one
 >
 > **Conclusions:**
 > While General Warren bears tactical responsibility for the execution of the October offensive, strategic responsibility lies with the Lincoln Administration. The President and Secretary of War ordered an offensive that military professionals judged unwise, then scapegoated the general who executed their orders.
@@ -901,14 +901,14 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 
 **Joint Committee Findings:**
 
-> "The Rappahannock-Rapidan Campaign of October 1863 represents one of the worst military disasters in American history. 45,600 Union casualties were sustained in two weeks of futile attacks on impregnable Confederate positions.
+> "The Rappahannock-Rapidan Campaign of October 1863 represents one of the worst military disasters in American history. Some 17,500 Union casualties were sustained in two weeks: one token assault on impregnable Confederate positions, followed by a withdrawal the army's own corps commanders failed to execute promptly.
 >
 > **Findings:**
 > 1. The offensive was ordered primarily for political, not military, reasons
-> 2. General Warren warned repeatedly about likely casualties and was overruled
+> 2. General Warren warned in writing (his memorandum of late September) that the fords could not be carried by assault
 > 3. Secretary Stanton explicitly stated that casualties were acceptable for political benefit
 > 4. The strategic situation made success nearly impossible
-> 5. The offensive continued long after it was clear it would fail
+> 5. Senior corps commanders delayed the commanding general's withdrawal orders, converting an orderly retreat into a costly one
 >
 > **Conclusions:**
 > While General Warren bears tactical responsibility for the execution of the October offensive, strategic responsibility lies with the Lincoln Administration. The President and Secretary of War ordered an offensive that military professionals judged unwise, then scapegoated the general who executed their orders.
@@ -1094,7 +1094,7 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 **The Three-Month Disaster:**
 
 **October:**
-- 14-day offensive: 45,600 Union casualties, 13,260 Confederate
+- 14 days: one token assault, then a grinding withdrawal; ~17,500 Union casualties, ~5,500 Confederate
 - Zero permanent gains
 - Warren scapegoated and relieved
 - Army shattered
@@ -1116,19 +1116,19 @@ Part 4 covers the devastating aftermath of the Fourteen Days' Meat-Grinder and t
 
 **Union Total:**
 - August probes: ~620
-- September operations: ~20,700
-- October Meat-Grinder: ~45,600
+- September reconnaissance in force: ~3,500
+- October Meat-Grinder: ~17,500
 - November-December: ~2,400 (desertions, disease)
-- **Total:** ~69,320
+- **Total:** ~24,000 (plus mass desertion)
 
 **Confederate Total:**
 - August probes: ~185
-- September operations: ~6,100
-- October Meat-Grinder: ~13,260
+- September operations: ~1,000
+- October Meat-Grinder: ~5,500
 - November-December: ~800
-- **Total:** ~20,345
+- **Total:** ~7,500
 
-**Casualty Ratio (5 months):** 3.4:1 in favor of Confederates
+**Casualty Ratio (5 months):** ~3.2:1 in favor of Confederates
 
 **Strategic Result:**
 - Union offensive capability destroyed
@@ -1206,7 +1206,7 @@ The Rappahannock-Rapidan Campaign will be remembered as:
 **Key Dates:**
 - Meade sacked: August 1, 1863
 - Warren appointed: August 3, 1863
-- Fourteen Days' Meat-Grinder: October 10-23, 1863 (~45,600 Union casualties)
+- Fourteen Days' Meat-Grinder: October 10-23, 1863 (~17,500 Union casualties; token assault, then a grinding withdrawal)
 - Relief order drafted: October 24, 1863
 - Joint Committee votes: November 12, 1863
 - Warren relieved: January 1, 1864 ("The Mature Consideration Farce")

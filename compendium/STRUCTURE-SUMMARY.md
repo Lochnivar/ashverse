@@ -1,5 +1,7 @@
 # COMPENDIUM STRUCTURE - SUMMARY & RECOMMENDATIONS
 
+> **⚠ SUPERSEDED IN PART (Dec 15, 2026, author-locked):** the Harrisburg → Potomac sequence, Hagerstown, and the Rapidan figures were revised. Harrisburg is held as the only reliable Susquehanna crossing; Early raids Reading and returns; Hampton crosses at Wrightsville and is killed east of York; Pickett breaks out at Camp Hill (~Jul 12–13) and the bridges burn; Hood holds the South Mountain gaps; the Potomac is recrossed ~Jul 18–20. **No Battle of Hagerstown.** Meat-Grinder (revised Dec 16): Warren's token assault at Kelly's Ford, then a grinding withdrawal at the Rapidan fords and in the Wilderness; ~17.5k Union vs ~5.5k plus mass desertion. **Authoritative:** `canon-master-document.md` and `edits/proposed-canon-rapidan-campaign-2026-12-15.md`. Where this file disagrees, those win.
+
 **Status:** STRUCTURE COMPLETE - Ready for Content Development  
 **Date:** December 9, 2025
 

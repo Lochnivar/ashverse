@@ -1,5 +1,7 @@
 # POD Campaign - Part 2: Harrisburg Occupation (July 3-8, 1863)
 
+> **Note (Dec 15, 2026, author-locked):** this file covers July 3–8 and remains canon for the occupation and the Battle of Camp Hill. Its hand-off to Part 3 was updated to the revised sequence: **Early raids Reading and returns to Harrisburg** (the only reliable Susquehanna crossing; the Wrightsville bridge burned Jun 28); Washington diverts Meade twice; Hampton is killed east of York; Pickett breaks out ~Jul 13; the bridges burn; the Potomac is recrossed ~Jul 18–20. See [Part 3](./part-03-reading-raid-return.md) and `canon-master-document.md` §3. **Open:** ANV strength here (~70k) vs canon (~55k).
+
 **Campaign:** Point of Divergence Campaign  
 **Part 2 Coverage:** July 3-8, 1863 (6 days)  
 **Focus:** March to Harrisburg, surrender, occupation, strategic decision-making; Early departs July 5 for Reading raid  
@@ -38,7 +40,7 @@
 
 **Why This Works:**
 - Longstreet holds Harrisburg in strength (in character, professional)
-- Early's raid forces Meade's catch-22: split between Harrisburg and York
+- Early's raid sets up the race: can Early get back before Meade's line hardens? (Part 3)
 - Meade stays at Harrisburg west bank; telegraph disinformation; no assault after Camp Hill probe
 - Both generals look competent throughout
 
@@ -595,17 +597,17 @@ He signs it, then says quietly to Reynolds and Hancock:
 **Hood:** "The whole army, sir?"
 
 **Longstreet:**
-> "No. The main body stays here. We hold Harrisburg, we hold Meade. If we march the whole army to Reading, he follows?or worse, he crosses and cuts us off. So we send one division: Early. Planned contingency. Early departs tomorrow?July 5?for Reading. Twenty-four to thirty-six hours there: hit the canal and railroad as hard as he can, then withdraw southeast toward Lancaster and York. Point is political panic and force diversion, not tonnage. We stay here and lock Meade down."
+> "No. The main body stays here. We hold Harrisburg, we hold Meade, and we hold the only bridges home. The Wrightsville bridge is ashes; Early's own men watched it burn. If we march the whole army to Reading, Meade takes these bridges and we never get back across. So we send one division: Early. Planned contingency. Early departs tomorrow, July 5, for Reading. Thirty-six hours there at most: hit the railroad and the canal as hard as he can, then come back here. Point is political panic and force diversion, not tonnage. We stay here and keep the door open."
 
 **Early:** "I can do it, sir."
 
 **Longstreet:**
-> "I know. Damage as permanent as you can make it in a day and a half. Then get out. We'll hold Harrisburg until we see how Meade reacts. When the time is right, we break out and reunite west of Gettysburg."
+> "I know. Damage as permanent as you can make it in a day and a half. Then come back the way you went. We hold these bridges until you return. Then we break out."
 
 **Orders Issued (15:00-17:00):**
 
-1. **Early's Division:** Prepare to march at first light July 5; route Harrisburg?Lebanon?Reading; mission: raid Reading 24?36 hours, then withdraw SE toward Lancaster/York
-2. **Cavalry (Hampton):** Screen south; maintain contact with Meade; report any Union movement; when Early is en route, cavalry-heavy contingent may support raid axis (Wrightsville/York area) per separate orders
+1. **Early's Division:** Prepare to march at first light July 5; route Harrisburg → Lebanon → Reading; mission: raid Reading 24–36 hours, then **return to Harrisburg** along the Lebanon Valley; be back by July 12
+2. **Cavalry (Hampton):** Hampton's brigade accompanies Early and screens the raid; on the return, rides south to Columbia to make a show of crossing (deception; see Part 3). Fitz Lee screens Meade from the bridgehead
 3. **Main body:** Remain at Harrisburg; maintain positions on heights and east bank; continue foraging and refit
 4. **Medical:** Treat wounded from morning battle
 5. **Quartermaster:** Continue foraging (west and east bank operations)
@@ -655,7 +657,7 @@ He signs it, then says quietly to Reynolds and Hancock:
 **The Stage is Set:**
 - Early departs July 5 for Reading raid (24?36 hours there, then withdraw toward Lancaster/York)
 - Main body holds Harrisburg through the week (July 6?8)
-- Meade holds west bank; catch-22 when Early hits Reading (split between Harrisburg and York)
+- Meade holds west bank; the race begins when Early hits Reading (Part 3)
 
 ---
 
@@ -677,11 +679,11 @@ He signs it, then says quietly to Reynolds and Hancock:
 ### Confederate Achievement:
 
 **Strategic:**
-- Occupied Pennsylvania capital for 6 days (political victory)
+- Occupied Pennsylvania capital (July 3–13 in total; see Part 3) (political victory)
 - Rested army; main body held Harrisburg through the week
 - Made strategic decision: Reading raid as contingency (Early only, departs July 5)
 - Maintained position; Meade pinned on west bank (never went to Baltimore)
-- Early's raid forces Meade's catch-22 (split between Harrisburg and York)
+- Early's raid begins the race for the bridgehead (Part 3)
 
 **Material:**
 - ??? Arsenal: 18,000-20,000 rifles, 2M+ rounds
@@ -693,8 +695,8 @@ He signs it, then says quietly to Reynolds and Hancock:
 **Operational:**
 - ??? Fortified heights (July 3-5)
 - ??? Repulsed Union assault (July 5, 7:1 ratio)
-- ??? Shifted army east (July 6-9, undetected)
-- ??? Departed cleanly (July 10, no interference)
+- Held the bridges and the Camp Hill bridgehead (July 3–13)
+- Broke out July 13 (Part 3)
 
 **Psychological:**
 - Independence Day march (July 4, dignified humiliation?cold, crushing presence rather than mockery)
@@ -715,12 +717,12 @@ He signs it, then says quietly to Reynolds and Hancock:
 - Washington telegram barrage (evening July 3) demanding immediate visible aggression
 - Meade's July 5 probe framed as political necessity to demonstrate action, despite knowing Longstreet will hold defensively
 - Post-repulse wire to Lincoln justifies holding west bank; split force if raid threatens Reading/York
-- Catch-22 when Early hits Reading: split between Harrisburg and York; not enough at either
+- When Early hits Reading, Washington diverts Meade twice (Philadelphia; York); see Part 3
 
 **Outcome:**
 - Army preserved (didn't continue futile assaults)
-- Harrisburg lost for week (political embarrassment)
-- Early's raid forces split (Meade sends detachment to York); main body remains at Harrisburg until Pickett's breakthrough (Part 3)
+- Harrisburg lost for ten days (political embarrassment)
+- Main body of the AoP invests Camp Hill until Washington orders three corps to York; Pickett breaks out July 13 (Part 3)
 
 ---
 
@@ -730,7 +732,7 @@ He signs it, then says quietly to Reynolds and Hancock:
 - July 5 battle: 650 (150 killed, 500 wounded)
 - Skirmishes July 3-4, 6-9: ~250
 - **Total: ~900 casualties out of 70,000 (1.3%)**
-- Combat effective strength July 10: ~69,750
+- Combat effective strength July 8: ~69,750 *(open: canon says ~55k at Harrisburg)*
 
 **Union Casualties (Entire Week):**
 - July 5 battle: 4,600
@@ -739,7 +741,7 @@ He signs it, then says quietly to Reynolds and Hancock:
 
 **Time:**
 - Confederate rest: 6.5-7 days (varies by unit, most got full 7)
-- Union holds west bank; when Early hits Reading, Meade splits (catch-22); see Part 3
+- Union holds west bank; the race begins when Early hits Reading (Part 3)
 
 ---
 
@@ -810,18 +812,18 @@ He signs it, then says quietly to Reynolds and Hancock:
 
 **Recommend:** LOCK AS CANON
 
-**Next:** Integrate with Part 3 (Reading Raid & Return): Early's raid (departs July 5), Reading 24?36 hours, Meade's catch-22, Early slips past York, cavalry clash at Wrightsville, Pickett's breakthrough at Harrisburg, reunion west of Gettysburg.
+**Next:** Part 3 (Reading Raid, Breakout, Race to the Potomac): Early raids Reading and returns; Washington diverts Meade twice; Hampton killed east of York; Pickett breaks out July 13; bridges burned; Hood holds the South Mountain gaps; Potomac recrossed July 18–20.
 
 ---
 
 ## NEXT: PART 3
-
+**Part 3 Coverage:** July 5–20, 1863
 **Part 3 Coverage:** July 5?August 6, 1863
-- Early's raid: departs Harrisburg July 5, Reading ~July 7?8 (24?36 hours)
+- Early returns to Harrisburg (~July 12); the race against Meade's clock
 - Meade's catch-22: splits between Harrisburg and York
-- Early slips past York (July 10?11); cavalry clash at Wrightsville (Hampton killed, Fitz Lee promoted)
-- Pickett's breakthrough at Harrisburg (July 15?16)
-- Reunion west of Gettysburg (July 12?14); march to Potomac; Act 1 close August 6
+- Washington diverts Meade twice: reinforcements to Philadelphia; I/II/XI Corps to York after Hampton's Wrightsville crossing (Hampton killed July 11)
+- Pickett's breakout (July 13); the Harrisburg bridges burned
+- Race to the Potomac down the Cumberland Valley; Hood holds the South Mountain gaps; recross at Williamsport July 18–20
 - Campaign conclusion
 
 ---

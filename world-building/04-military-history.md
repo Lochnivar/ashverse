@@ -14,6 +14,7 @@
 - `world-building/military/wwii-separate-wars.md`
 
 ## I. MILITARY STRENGTH: THREE REPUBLICS (1865-1939)
+> *Note (Dec 17, 2026): the Concord has **four** members (Texas included), and the revised Treaty of Cincinnati has **no army caps**. Military-strength figures tied to a 25,000 cap need review.*
 
 ### **LOCKED CANON - NO CHANGES ALLOWED**
 
@@ -184,6 +185,7 @@ Appomattox Court House: site of Grant's surrender, February 20, 1865.
 The war ends where, in another timeline, it ended for the other side.
 
 ## IV. WORLD WAR I (1914-1919/1920)
+> **SUPERSEDED (Dec 17, 2026 author lock).** All WWI canon in this section is replaced by `world-building/reference/wwi-1914-1919.md`: **no North American war entry** (joint armed neutrality; "the Concord is the message"); a four-member Concord with Texas reluctant; the USA as the Allies' arsenal and banker; the Allies win on points ~1919. Cables went to San Francisco, not Sacramento. Kept for reference only.
 
 ### **LOCKED CANON - Explicit Chapter Required**
 
@@ -399,6 +401,7 @@ who thought they were still enemies.
 - **The Pattern** - Establishes pattern of cooperation under external threat
 
 ## V. WORLD WAR II (1939-1945/1949): TWO SEPARATE WARS
+> **SUPERSEDED (Dec 17, 2026 author lock).** Per the author's ground rule, **all WWII canon is superseded by default** pending a fresh-canvas rework. Nothing below is canon unless explicitly brought back.
 
 ### The Critical Divergence
 

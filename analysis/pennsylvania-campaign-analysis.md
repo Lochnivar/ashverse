@@ -1,5 +1,7 @@
 # Pennsylvania Campaign: Plausibility Analysis
 
+> **⚠ SUPERSEDED IN PART (Dec 15, 2026, author-locked):** Early no longer slips past York; he returns to Harrisburg. **York is a distraction:** Washington orders three corps there to crush what is really Hampton's cavalry crossing at Wrightsville (Hampton killed east of York). Pickett breaks out at Camp Hill ~Jul 12–13. There is no reunion west of Gettysburg. **Authoritative:** `canon-master-document.md` §3 and `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §2d.
+
 **Date:** December 10, 2025  
 **Status:** ANALYSIS  
 **Topic:** Longstreet's Pennsylvania Campaign (July-October 1863)

@@ -5,6 +5,8 @@
 **Focus:** Limited offensives, mounting skirmish casualties, political pressure escalating  
 **Date Created:** December 29, 2025
 
+> **⚠ SUPERSEDED IN PART (Dec 16, 2026, author-locked; replaces the Dec 15 note):** September is **reconnaissance in force**, not assaults: Warren, the army's former chief engineer, is measuring and confirming a line he already suspects is unassailable. **September total ~3,500 Union / ~1,000 Confederate.** In late September he sends Washington the **Warren Memorandum** (the fords can't be carried by assault; both flanks are covered). The operation-by-operation narrative and figures below are **pre-revision and await rewrite**. **Authoritative:** `canon-master-document.md` §5 and §5a; `rapidan-campaign-index.md`. ANV ~55–58k; cavalry under Fitz Lee.
+
 ## OVERVIEW
 
 Part 2 covers the month-long probing phase where Warren tests Longstreet's defenses with limited attacks while political pressure for a major offensive intensifies.
@@ -14,13 +16,13 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 - **September 11-20:** Push to Culpeper Court House
 - **September 21-30:** Probes at Rapidan line, casualties mount
 
-**Key Pattern:** Every Union attack gains minor ground but bleeds heavily against Confederate prepared positions. Warren is slowly discovering what awaits him in October.
+**Key Pattern (revised Dec 16):** Each reconnaissance in force confirms what Warren already suspects: the fords are fortified beyond assault. He is not discovering what awaits him in October; he is documenting it.
 
 **Casualties This Month:**
-- Union: ~8,000
-- Confederate: ~2,800
+- Union: ~3,500
+- Confederate: ~1,000
 
-**Key Outcome:** Warren knows attacking Longstreet's line will be disastrous, but political pressure makes October offensive inevitable.
+**Key Outcome (revised Dec 16):** Warren knows attacking Longstreet's line will be disastrous and says so in writing. Political pressure makes *an* October offensive inevitable, so he plans one token assault and a withdrawal.
 
 **Other Parts:**
 - **Part 1:** Meade's Fall & Warren's Rise (August) - Complete
@@ -59,7 +61,7 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 
 **Commander:** Lieutenant General James Longstreet
 
-**Strength:** ~67,000 all arms
+**Strength:** ~55,000–58,000 all arms
 
 **Position:** Fortified Rappahannock-Rapidan line, Fredericksburg to Gordonsville (40-mile front)
 
@@ -73,7 +75,7 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 - First Corps (Hood): ~19,000
 - Second Corps (Ewell): ~18,900
 - Third Corps (Hill): ~19,000
-- Cavalry (Hampton): ~9,000 sabers
+- Cavalry (Fitz Lee): ~9,000 sabers
 - Artillery Reserve: ~1,100
 
 **Defensive Line Status:**
@@ -128,11 +130,11 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 **September 3:**
 - II Corps reaches Kelly's Ford area, deploys north of Rappahannock
 - V Corps closes up
-- Confederate cavalry (Hampton) observes, reports to Longstreet
+- Confederate cavalry (Fitz Lee) observes, reports to Longstreet
 
 **Confederate Response:**
 
-**Longstreet (receiving Hampton's report):**
+**Longstreet (receiving Fitz Lee's report):**
 > "Warren's concentrating at Kelly's Ford. Either a feint or a real attack. Strengthen the garrison. Bring Rodes' division closer. But don't commit everything - he might be trying to draw us out."
 
 **Actions:**
@@ -265,7 +267,7 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 - Organized units cover withdrawal (Irish Brigade rearguard, loses heavily)
 
 **14:00:** Last Union troops across Rappahannock
-- Confederate cavalry (Hampton) pursues briefly, driven back by Union artillery on north bank
+- Confederate cavalry (Fitz Lee) pursues briefly, driven back by Union artillery on north bank
 
 ### SEPTEMBER 4 - BATTLE OF KELLY'S FORD - RESULTS
 
@@ -745,7 +747,7 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 - Morale: Very poor (newspapers calling September "the month of butchery")
 
 **Confederate Army of Northern Virginia:**
-- Strength August 31: ~67,000
+- Strength August 31: ~57,000
 - September losses: ~6,100
 - September reinforcements: ~2,200 (from hospitals, militia conversions)
 - **Strength September 30:** ~63,100
@@ -848,7 +850,7 @@ Part 2 covers the month-long probing phase where Warren tests Longstreet's defen
 
 **Army Strength (End of September):**
 - Union: ~113,800 (down from 126,000 - losses + reinforcements)
-- Confederate: ~63,100 (down from 67,000 - losses + reinforcements)
+- Confederate: ~63,100 (revised: ~57,000 in August, plus Bragg's troops arriving in October, minus losses)
 
 **The Stage is Set:**
 By September 30, everyone knows what's coming:
@@ -861,7 +863,7 @@ By September 30, everyone knows what's coming:
 ## NEXT: PART 3
 
 **Part 3 Coverage:** October 10-23, 1863 - The Fourteen Days' Meat-Grinder
-- Three major killing grounds (Rappahannock, Rapidan, Occoquan)
+- Three major killing grounds (Rappahannock, Rapidan, Wilderness)
 - Day-by-day battle accounts
 - ~28,000 Union casualties
 - ~7,000 Confederate casualties

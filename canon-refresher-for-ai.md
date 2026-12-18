@@ -25,7 +25,7 @@
 
 **July 1, 1863:** Lee dies of heart attack at Gettysburg  
 **July 2, 1863:** Longstreet takes command, countermarches NORTH (not west)  
-**Result:** Harrisburg occupied. Reading = Early's raid (planned contingency); Meade stays at Harrisburg then splits (catch-22); Pickett breaks through at Harrisburg; Early slips past York; reunion west of Gettysburg. North loses will to fight.
+**Result:** Harrisburg occupied. Harrisburg held as the only reliable Susquehanna crossing; Early raids Reading and returns; Washington diverts Meade's forces (Philadelphia panic; Hampton's cavalry crossing at Wrightsville, Hampton killed east of York); Pickett breaks out at Camp Hill and the bridges burn; Hood holds the South Mountain gaps; Potomac recrossed ~Jul 18–20. North loses will to fight.
 
 ---
 
@@ -36,7 +36,7 @@
 |------|-------|
 | Jul 1863 | Lee dies, Longstreet takes command |
 | Jul-Oct 1863 | Longstreet's Pennsylvania-Maryland raid |
-| Aug-Sep 1863 | Warren's Meat-Grinder (Rappahannock-Rapidan disaster) |
+| Sep–Oct 1863 | Warren's Meat-Grinder (Oct 10–23): an engineer's token assault, then a grinding withdrawal; ~17.5k Union vs ~5.5k plus mass desertion; morale collapses |
 | Jun-Jul 1864 | Pickett's Lightning Raid |
 | Nov 1864 | McClellan elected (Lincoln loses) |
 | Feb 1865 | Grant's Final Gamble fails at Appomattox |
@@ -44,10 +44,14 @@
 | 1865-1894 | Northern Raids (~400 raids, 200k slaves freed) |
 | 1873 | California secedes |
 | 1877 | Texas secedes from CSA |
-| 1894 | Slavery dies in practice (economics, not morality) |
-| 1905 | Legal abolition in CSA |
+| 1894 | Free-womb law: slavery's future dies (politics and economics, not morality) |
+| 1905 | Uncompensated abolition under Vardaman; caste, not terror, follows |
+| ~1909-10 | Treaty of Honolulu (neutral Hawaii); Japan buys the Philippines |
+| 1914-1919 | WWI: no North American entry; Allies win on points ~1919 |
+| 1917 | Zimmerman telegram: "the Concord is the message" (armed neutrality) |
 | 1919 | American Concord (4 nations: USA, CSA, California, Texas) |
-| 1939 | Europe burns (Stalin invades Poland, NOT Hitler) |
+| 1933-34 | Oregon and Washington join California |
+| 1939 | Europe burns (*WWII canon superseded by default; fresh-canvas rework pending*) |
 
 ### The Four Nations (1939)
 - **USA:** North + West (minus California). Lost the war.
@@ -112,8 +116,11 @@
 ### Treaty of Cincinnati (March 31, 1865)
 - USA recognizes CSA independence
 - West Virginia stays USA (LOCKED)
-- Native super-states recognized (Article 4)
-- Mormon Deseret recognized (Article 7)
+- "The United States consents to the separation": no army caps, no D.C. clause, no reparations
+- Article 4: shared influence in Indian lands not under effective civil government (Texas protests)
+- Article 6: no extradition; Confederate law returns to occupied land (re-enslavement); Black Union soldiers stay free
+- Article 9: free Mississippi navigation
+- Mormon Deseret independent in its own right
 - Signed by McClellan (Lincoln never signs)
 
 ### American Concord (1919)
@@ -144,5 +151,5 @@
 
 ---
 
-**Last Updated:** December 29, 2025
+**Last Updated:** December 17, 2026 (blanket lock: treaty, slavery, caste, Native nations, California/Pacific, WWI; see `world-building/reference/`)
 

@@ -120,7 +120,7 @@ Lincoln does not have to sign the treaty. He loses the election fair and square,
 | **1893-1901** | Theodore Rathbone (TR analogue) | Constitutional Union Party | CUP reformer, "Bull Moose" energy |
 | **1901-1909** | Charles Evans Hughes analogue | Constitutional Union Party | CUP, abolition supporter |
 | **1909-1917** | Al Smith analogue | National Union Party | NUP, trade-opening |
-| **1917-1921** | Leonard Wood analogue | Constitutional Union Party | CUP, preparedness, WWI entry |
+| **1917-1921** | Leonard Wood analogue | Constitutional Union Party | CUP, preparedness, armed neutrality (no WWI entry; leashed by his coalition and the Concord) |
 | **1921-1929** | Warren G. Harding analogue (James Eli Watson) | National Union Party | NUP, "return to normalcy" |
 | **1929-1933** | Herbert Hoover analogue (Charles Curtis) | Constitutional Union Party | CUP, austerity, takes Depression blame |
 | **1933-1939+** | Franklin D. Wynkoop (FDR analogue) | National Union Party | NUP, New Deal, Economic Concord |
@@ -299,7 +299,7 @@ California presidents serve one non-renewable six-year term, then retire to thei
 | **1873–1879** | Leland Stanford | Globalist | "The Railroad Baron" | ✅ LOCKED - Railroad baron who makes California a republic |
 | **1879–1885** | Collis P. Huntington | Globalist | "The Hub Builder" | ✅ LOCKED - Turns SF into the Pacific hub |
 | **1885–1891** | James G. Fair | Nationalist | "The Silver King" | ✅ LOCKED - Comstock Lode "Silver King," interior wealth |
-| **1891–1897** | Claus Spreckels | Globalist | "The Sugar King" | ✅ LOCKED - Hawaii deals that start the Pacific empire |
+| **1891–1897** | Claus Spreckels | Globalist | "The Sugar King" | ✅ LOCKED - Hawaii deals that build the Pacific commerce (loans and sugar contracts with a sovereign kingdom; opposes overthrow) |
 | **1897–1903** | William Randolph Hearst | Globalist | "The Press Lord" | ✅ LOCKED - Press-lord president; owns the news |
 | **1903–1909** | Hiram Johnson | Nationalist | "The Trust Buster" | ✅ LOCKED - Anti-monopoly reformer (only opposition win) |
 | **1909–1915** | Florence Collins Porter | Globalist | "The Organizer" | ✅ LOCKED - First woman president in North America; newspaper owner/editor, political organizer, "radio pioneer" |
@@ -370,6 +370,7 @@ California presidents serve one non-renewable six-year term, then retire to thei
 - **Kitchen Table Issues:** Regulated growth, labor rights, fair for everyone, protected rights
 
 ## VII. TREATY OF CINCINNATI
+> **SUPERSEDED (Dec 17, 2026 author lock).** The articles below are replaced by `world-building/reference/treaty-of-cincinnati-articles.md` (separation by consent; no army caps; no D.C. clause; no border-state limits; Article 4 shared influence; Article 9 Mississippi navigation; ratification by exchange) and `treaty-of-cincinnati-reenslavement.md`. Kept for reference.
 
 ### **PERMANENT LOCK - NO CHANGES ALLOWED**
 

@@ -75,6 +75,14 @@
 - What if Grant is promoted? → **Handled:** Possible but less likely
 - What if someone else is promoted? → **Not tested:** Assumes no promotion
 
+## UPDATE (Dec 15, 2026, author-locked): THE MECHANISM
+
+The original analysis argued "no promotion" from general NTL circumstances but didn't address the strongest objection: **Vicksburg still happens, so Grant's case looks stronger, not weaker.** The Western theater revision supplies the mechanism:
+- **OTL, Grant's March 1864 promotion rested on Vicksburg *and* Chattanooga** (the rescue that made him indispensable).
+- **NTL:** the **Western hold order** (Jul 1863) means **no Chickamauga, no Chattanooga crisis, no Missionary Ridge**, and the Military Division of the Mississippi is never created in Oct 1863. **Grant has Vicksburg alone**, and Washington is consumed by the East.
+- Halleck keeps him **pinned at Vicksburg** by Breckinridge's campaigns through early 1864.
+- See `canon-master-document.md` → "Western Theater Events (1863-1865)".
+
 ## FINAL RESULT
 
 **Plausibility Score: 87%** (Very Strong)  

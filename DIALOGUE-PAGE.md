@@ -1,131 +1,112 @@
-# AshVerse – Harrisburg to Force Reunion
-## Context Refresh for CursorAI | July 3–~July 14, 1863
+# AshVerse – Harrisburg to the Potomac
+## Context Refresh for CursorAI | July 3–~July 20, 1863
+
+*(Revised Dec 15, 2026, author-locked. Working record: `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §2d. Replaces the earlier version in which Early escaped south past York and the army reunited west of Gettysburg.)*
 
 ---
 
 ### Background: Why Longstreet is at Harrisburg
 
-Lee dies of a heart attack during the Battle of Gettysburg (the POD). Longstreet assumes command, wins at Gettysburg, and moves on Harrisburg — the state capital and a significant strategic and political target. Longstreet knew that if Meade followed him across the Susquehanna, he would be boxed in. He took the opportunity anyway — holding a state capital was worth the risk, but he planned for the contingency. The Reading raid sequence is not a reaction to being trapped. It is the execution of a plan Longstreet already had in mind when he decided to take Harrisburg.
+Lee dies of a heart attack during the Battle of Gettysburg (the POD). Longstreet assumes command, wins at Gettysburg, and moves on Harrisburg, the state capital and a significant strategic and political target. Longstreet knew that if Meade followed him to the Susquehanna, he would be boxed in. He took the opportunity anyway: holding a state capital was worth the risk, but he planned for the contingency. The Reading raid sequence is not a reaction to being trapped. It is the execution of a plan Longstreet already had in mind when he decided to take Harrisburg.
+
+**The geography that shapes everything:** on **June 28, 1863**, Union militia **burned the Columbia–Wrightsville bridge** to stop Gordon's brigade of Early's division *(verify)*. The lower Susquehanna is about a mile wide, and only the Union has pontoon trains. **Harrisburg's bridges are the only reliable recrossing of the lower river.** Whoever holds them decides who can cross. An army east of the river without them is trapped.
 
 ---
 
-### Phase 1: Occupation of Harrisburg (July 3–8)
+### Phase 1: Occupation of Harrisburg (July 3)
 
-- Longstreet occupies Harrisburg east bank with ~50–55k effective troops. **Early's division is present only July 3–5; Early departs for Reading on July 5.** Longstreet's main body remains at Harrisburg through the week (July 3–8).
-- Secures key crossings (Camelback Bridge/Market Street), fortifies west-bank approaches at Camp Hill.
-- Department of the Susquehanna militia (~6–10k under Couch) skirmishes but cannot prevent occupation — raw troops, heavily outnumbered, defensive mandate only.
-- Meade arrives south/central PA but hesitates a full assault — river/urban fighting risk.
-- ANV uses telegraph disinformation to maintain bluff posture.
+- Longstreet occupies Harrisburg (east bank) with ~50–55k effective troops.
+- Holds the **Market Street (Camelback) bridge** and the **Cumberland Valley RR bridge**, plus a **fortified bridgehead at Camp Hill** on the west bank *(verify both bridges)*. Burns the **Rockville RR bridge** above the city *(verify)*.
+- Captures the **State Arsenal** (18,000–20,000 rifles, 2M+ rounds, 40+ guns). The ANV is resupplied.
+- Department of the Susquehanna militia (~6–10k under Couch) is pushed out to the east and cannot prevent occupation.
+- **Meade invests the Camp Hill bridgehead from the west bank with his whole army.** He does not cross east: the river is too wide for his pontoon train, which is back in Maryland anyway. **Meade knows Harrisburg is the only reliable exit,** so he corks it.
+- **Why Meade doesn't assault:** a long bridge into a fortified city is Burnside's Bridge in reverse. He invests and waits for strength.
 
 ---
 
-### Phase 2: Longstreet's Decision – The Reading Raid (July 4–5)
+### Phase 2: The Plan and the Race (July 4–5)
 
-Longstreet's situation at Harrisburg is exactly what he anticipated when he decided to take it:
-- Meade has followed him across the Susquehanna and holds the west bank in strength.
-- He cannot punch south through Meade directly.
-- He cannot stay indefinitely — Union forces will eventually concentrate and overwhelm him.
-- He cannot go north — too deep into Union territory.
+Longstreet's position is exactly what he anticipated:
+- Meade holds the west bank in strength.
+- He can't break out yet; the Camp Hill line is too strong.
+- He can't stay indefinitely; Meade's line gets deeper and stronger every day.
 
-This is the contingency he planned for. The Reading raid is not an improvisation — it is the execution of a known plan to create the conditions for extraction.
+**Longstreet's plan:** detach **Early's division (~5–6k)** with **Hampton's cavalry** for a lightning raid on **Reading**, then bring Early back before Meade is reinforced and dug in enough to make a breakout impossible. **It's a race against Meade's clock, not a bet on Meade guessing wrong.** The raid serves two purposes:
+1. **Political panic:** "Rebels raid the industrial heart of Pennsylvania while holding the state capital."
+2. **Force diversion:** panic in Washington and Philadelphia pulls troops away from Meade.
 
-**Longstreet's plan:** Detach Early's division (~5–6k, cavalry-heavy) for a lightning raid on Reading. Critically, Longstreet **cannot simply withdraw Early and run for it** — he needs to keep Meade locked down at Harrisburg. If Longstreet pulls troops to consolidate for a breakout, Meade sees the garrison thinning and concentrates his full strength to block the crossing. Longstreet needs Meade to believe the main ANV force is still anchored at Harrisburg while Early operates independently. The raid serves two purposes:
-1. **Political panic** — "Rebels raid industrial heart of Pennsylvania while holding the state capital." Washington and the Northern public react with alarm disproportionate to the actual military threat.
-2. **Force diversion** — The raid forces Meade to split his army to cover both Harrisburg AND the raid's escape route, thinning the Harrisburg garrison enough for Pickett to punch through.
-
-This is not a brilliant tactical stroke. It is the execution of a **contingency plan** — Longstreet is working the play he already had in mind. If Meade holds at Harrisburg despite the split, Longstreet will need another plan.
+This is not a brilliant tactical stroke. It is a **contingency plan**, and Longstreet is working the play he already had in mind.
 
 ---
 
 ### Phase 3: Early's Raid on Reading (July 5–12)
 
-- **Early departs Harrisburg July 5** and marches SE (~60 mi to Reading; 2–3 days forced march).
-- Hits Reading ~July 7–8. **Raid duration scaled back to 24–36 hours** (not the original 60-hour total destruction plan).
-- Targets: P&R Railroad infrastructure — burn select bridges, rolling stock, sidings. Extort ransoms/supplies.
-- Damage is **as permanent as Early can make it** in 24–36 hours (burn bridges, destroy rolling stock, wreck what he can). The *point* of the raid at this time is not the economic damage — it is **political panic and force diversion**. The headline matters more than the damage report.
-- Early withdraws SE to Lancaster (~32–35 mi, 1 day forced march), then toward York.
+- **Early departs Harrisburg July 5**, marching east (~60 mi; 2–3 days).
+- Hits Reading **~July 7–8** for **24–36 hours.** Targets: P&R Railroad infrastructure (the anthracite artery to Philadelphia). Burns select bridges, rolling stock, sidings. Extorts ransoms and supplies.
+- The damage is as permanent as Early can make it, but **the headline matters more than the damage report.**
+- **Early turns back along the east bank** to Harrisburg, brushing Couch's displaced militia and the emergency regiments railed in through Philadelphia. They harass him but can't stop him. **Back inside the Harrisburg lines ~July 12.**
 
-**Key point on the EP assumption:** The conventional alt-history assumption that a Confederate victory at Antietam would have shelved the Emancipation Proclamation reflects a misunderstanding of the EP's purpose. The EP was not a moral crusade or a morale document — it was cold strategic realpolitik: block European recognition, destabilize Confederate labor, enable Black military recruitment. A defeat would have made it *more* necessary, not less. Lincoln would have issued it as a revolutionary war measure out of desperation. This is relevant context for understanding how the Northern political landscape reacts to Confederate successes in this timeline.
-
----
-
-### Phase 4: Meade's Response and the Catch-22 (July 7–11)
-
-**Meade's intelligence problem:** He knows Early hit Reading (~July 7–8). He does NOT know:
-- How large Early's force actually is (scouts/refugees exaggerate: "8–12k+ rebels")
-- How much force Longstreet still holds at Harrisburg
-- Whether Longstreet plans to push through or hold
-
-**Meade reads the map.** He doesn't wait for Washington to tell him what's happening. He works the problem:
-- Early's only logical exit route south is Lancaster → York
-- York is the key chokepoint — the realistic crossing south of Harrisburg
-- If Early gets through York, he's free. If Longstreet follows, Meade's flank is exposed.
-- Lincoln will crucify him either way, but **losing York is catastrophically worse than losing Harrisburg.**
-
-**Meade's allocation:**
-- **60–70% (~50–60k)** stays at Harrisburg: III/V/VI Corps + reserves. Maintain investment.
-- **30–40% (~25–35k)** repositions to York: I/II/XI Corps + heavy cavalry (Buford/Kilpatrick ~5k). Anticipates Early arriving York ~July 10–11.
-- March to York is ~25–26 miles direct. Vanguard arrives July 8–9. Main body mid-march/strung out by July 9–10.
-
-**The catch-22 emerges organically:**
-- Leave enough at Harrisburg to stop Pickett → not enough at York to stop Early.
-- Leave enough at York to stop Early → not enough at Harrisburg to stop Pickett.
-- Split the difference → not enough at either place.
-
-Meade is not stupid. He is in an **unwinnable position forced by incomplete information.** No single decision he makes is wrong — collectively they tear his army apart.
-
-**Washington's role:** Lincoln has already been telegraphing Meade since Longstreet moved on Harrisburg. The political pressure compounds the tactical problem. Meade cannot afford to appear passive — Lincoln needs results.
+**Key point on the EP assumption:** The conventional alt-history assumption that a Confederate victory at Antietam would have shelved the Emancipation Proclamation reflects a misunderstanding of the EP's purpose. The EP was not a moral crusade or a morale document. It was cold strategic realpolitik: block European recognition, destabilize Confederate labor, enable Black military recruitment. A defeat would have made it *more* necessary, not less. Lincoln would have issued it as a revolutionary war measure out of desperation. This is relevant context for understanding how the Northern political landscape reacts to Confederate successes in this timeline.
 
 ---
 
-### Phase 5: Early Pushes Past York (July 10–11)
+### Phase 4: Washington Takes the Bait — Twice (July 8–11)
 
-- Early marches Lancaster → York (~24–26 mi, 1 day forced march). Arrives York area July 10 late / July 11 early.
-- Meade's York detachment vanguard is present but main infantry is **mid-march, strung out, not concentrated.**
-- Early feints Wrightsville crossing, skirmishes past piecemeal forces, slips south via secondary roads (Hanover direction/lower fords).
-- Early does not need to defeat the force at York — he just needs to get **past** it before Meade concentrates.
-- Escape succeeds ~July 11. Light casualties (~200–300).
+**First: Philadelphia.** Reading is hit. Philadelphia panics, as it nearly did in June 1863. Governor Curtin and the press demand protection. **Halleck and Stanton divert reinforcements meant for Harrisburg to Philadelphia.** Meade protests and is overruled. **His line doesn't thicken in time.**
 
-**Cavalry clash at Wrightsville (same window):** Meade sends cavalry south and across at Wrightsville to scout Early's movement. Longstreet, locked down at Harrisburg, has sent a **cavalry-heavy contingent** (Hampton) to screen the raid axis and support Early's flank. The two cavalry forces meet in the Wrightsville/York area. **Custer's Michigan Brigade** executes a sharp dash across the river; Hampton personally leads the Confederate countercharge to contain it. In the melee, **Hampton is killed.** Custer's raid is repulsed, but Confederate cavalry loses its commander. **Fitz Lee** (senior brigade commander) assumes cavalry corps command. Custer's rare success costs the Confederacy Hampton; the infantry outcome (Early slipping past York) is unchanged.
+**Second: Hampton at Wrightsville.** Early is heading back to Harrisburg, but **Hampton's cavalry** (~1,500–2,000) rides to **Columbia**, seizes canal boats in the slack-water pool above the dam *(verify)*, and **crosses to Wrightsville**, horses swimming alongside. A cavalry brigade can cross in a night; a division with guns can't.
+- **Washington believes it's Early** landing on the west bank, loose behind Meade, on the road to York, Baltimore, and Washington.
+- **Meade sees through it.** Longstreet's army corked at Harrisburg is the prize. Early's 5–6k loose behind the lines is a nuisance he can afford. He sends only a **guard** (cavalry and a division) to York to protect the **Northern Central RR**, his supply line.
+- **Washington is frothing for a total defeat.** After Gettysburg, it wants the rebels in Pennsylvania destroyed, not driven off. An isolated division looks like a prize to bag. Washington is convinced a "bottled" army needs fewer men to hold than it really does. **Halleck orders I/II/XI Corps + cavalry (~25–35k) south to crush Early.** Meade protests by telegram and is overruled.
 
----
+**Cavalry clash east of York (July 10–11):** Hampton's troopers meet **Custer's Michigan Brigade** between Wrightsville and York. **Hampton is killed** leading a charge. **Fitz Lee** (senior brigade commander) succeeds to the cavalry command. Custer gets his rare success. The cavalry breaks contact and rides west.
 
-### Phase 6: Pickett's Breakthrough at Harrisburg (July 15–16)
+**Washington's corps reach York** to bag a division and find a cavalry brigade that has already gone.
 
-- Longstreet's cavalry scouts confirm AoP is splitting — troops visibly moving south.
-- Longstreet sees the garrison thinning at Harrisburg. This is the opening his plan required.
-- Unleashes Pickett (~6–8k, fresh) to punch through the thinned west-bank lines at Camp Hill.
-- **Pickett succeeds.** This is not the historical Pickett's Charge — he is not hitting a prepared, full-strength position. He is exploiting a garrison that is actively weakening as troops march south.
-- ANV withdraws south through Cumberland Valley gaps.
-
-**Rear-echelon chaos:** Union supply trains and stragglers mid-march south hear gunfire and rumors ("Rebs broke through! Longstreet loose!"). Disorganized halts and reversals congest roads for hours before order is restored. This contributes to Early's ability to slip past York.
+**Meade is right twice and overruled twice.**
 
 ---
 
-### Phase 7: Force Reunion West of Gettysburg (~July 12–14)
+### Phase 5: Pickett's Breakout (~July 12–13)
 
-- **Early arrives first.** Smaller, lighter force moves faster on less congested roads. Early holds the pass/high ground west of Gettysburg, waiting for Longstreet's main body.
-- Longstreet's larger force arrives and assumes overall command.
-- Combined ANV moves west of South Mountain, follows the mountain south toward the Potomac.
-- Potomac crossing occurs weeks after Lee's OTL crossing — water levels have receded. No flooding obstacle.
+- Early is back. Longstreet's cavalry confirms the Camp Hill line has thinned as corps march south.
+- **Longstreet goes the moment Early is back;** there's no reason to wait.
+- **Pickett (~6–8k, fresh) breaks through the thinned Camp Hill line.** This is not the historical Pickett's Charge. He is hitting a line that should have doubled by now and didn't.
+- The ANV crosses its own bridges and **burns them behind it**, the mirror of Wrightsville. Then west through **Carlisle.**
+
+**Rear-echelon chaos:** Union supply trains and stragglers hear gunfire and rumors ("Rebs broke through! Longstreet loose!"). Disorganized halts and reversals congest roads for hours.
+
+---
+
+### Phase 6: The Race to the Potomac (July 13–20)
+
+- **The army** marches down the Cumberland Valley: Shippensburg → Chambersburg → Hagerstown. South Mountain stays between it and Washington's York corps.
+- **Meade refocuses and concentrates at Gettysburg,** the field where he lost. He has the York corps turning west and the broken Harrisburg force following down the valley (a stern chase, which favors the retreating army). His fast way to intercept is **west over South Mountain**; the slow way is south via Frederick and Turner's Gap.
+- **Hood's division holds the gaps (Cashtown/Monterey)** against Meade's lead elements while the army files past. It's a delaying action, not a battle, and mountain gaps cost the defender little. **This is Hood's audition for the matador role.**
+- **Fitz Lee's cavalry** rides back **through Gettysburg** and over the mountain to rejoin in the valley, screening and reporting Meade's concentration.
+- **~July 18–20:** Potomac recrossed at **Williamsport.** The river has fallen since the July 4 floods. **One breakout, no second battle.** Meade arrives a day or two too late.
+
+**The headline:** "**They took our capital, raided Reading, burned the bridges in our faces, and walked home.**"
 
 ---
 
 ### What Happens Next (Beyond This Document's Scope)
 
-- **Hood plays matador** down the Shenandoah Valley, screening the retreat and serving as bait to encourage Union pursuit — drawing Warren (Meade's replacement) toward prepared Confederate defenses on the Rappahannock/Rapidan.
-- **Warren** knows Hood is playing keep-away but cannot afford to ignore him. Lincoln is demanding results via telegraph. Warren is new, young, and doesn't have Meade's spine when it comes to pushing back on Washington.
-- **Meade is sacked ~August 1** ("want of aggression"). Warren appointed with orders to extract a win from the disaster.
+- *(Canon note, Dec 2026: Hood goes west in early 1864 to serve under Johnston, then replaces him at Atlanta on July 17, 1864. Unwounded in NTL. See the Western theater in `canon-master-document.md`.)*
+- **Hood plays matador** down the Shenandoah Valley, rested and resupplied through Winchester/Staunton, serving as bait to draw Warren toward the prepared Rapidan defenses.
+- **Meade is sacked August 1.** Washington never changes commanders while rebels are north of the Potomac. Once they're across, Meade's resignation is accepted. He was overruled twice and sacked for the escape Washington's orders made possible.
+- **Warren** (brigadier, chief engineer, the senior officer at the Potomac crossing) is appointed August 3 and promoted major general. **"This man fights."** He knows Hood is playing keep-away. As an engineer, he also knows by September that Longstreet's Rapidan line can't be assaulted, and he says so in writing. In October he makes a **token assault ("I tried")** with the withdrawal already planned; the corps commanders who outrank him slow-walk it into a grind. *(Revised Dec 16, 2026; see `canon-master-document.md` §5a.)*
 
 ---
 
 ### Key Character Notes
 
-- **Longstreet:** Defensive general who plans ahead. He knew taking Harrisburg meant risking being boxed in — he took it anyway because the opportunity was worth it, with the Reading raid as a planned contingency. Every decision is about getting his army home intact. He is methodical, not brilliant.
-- **Early:** Aggressive, fast-moving, independent operator. Perfect for the Reading raid and the York escape. Historically proven capable of exactly this kind of operation (cf. 1864 Washington raid).
-- **Hampton:** Killed in cavalry clash at Wrightsville (July 10–11) leading countercharge against Custer's dash. Longstreet had sent him with a cavalry-heavy contingent to screen Early's raid; Meade had sent cavalry across at Wrightsville to scout Early. Fitz Lee succeeds him.
-- **Custer:** Rare success — his dash at Wrightsville kills Hampton and costs the Confederacy its cavalry commander, though the dash is repulsed and Early still slips past York.
-- **Pickett:** Gets his glory — but earned, not wasted. He exploits a real opening rather than charging a prepared position.
-- **Meade:** Competent, reads the map, makes reasonable decisions. He is not outmaneuvered by Confederate brilliance — he is forced into an impossible position by incomplete information and political pressure.
-- **Warren:** Smart enough to see the trap. Not independent enough to ignore it.
-- **Lincoln:** Desperate, micromanaging via telegraph, politically hemorrhaging. Two steps away from riding south personally.
+- **Longstreet:** Defensive general who plans ahead. He took Harrisburg knowing he could be boxed in, because he held the only crossing and had a contingency. Every decision is about getting his army home intact. Methodical, not brilliant.
+- **Early:** Aggressive, fast-moving, independent operator. Perfect for the Reading raid. Historically proven at exactly this kind of operation (cf. the 1864 Washington raid). Knows the Wrightsville bridge is gone because his own brigade was there when it burned.
+- **Hampton:** Leads the deception. Crosses at Wrightsville and is killed east of York in the clash with Custer (July 10–11). Fitz Lee succeeds him.
+- **Custer:** Rare success: his brigade kills Hampton and costs the Confederacy its cavalry commander, though it bags nothing else.
+- **Pickett:** Gets his glory, earned and not wasted. He breaks a line that Washington thinned for him.
+- **Hood:** Holds the South Mountain gaps; earns the matador role.
+- **Meade:** Competent, reads the map, makes the right decisions, and is overruled. Not outmaneuvered by Confederate brilliance; undone by Washington's appetite.
+- **Warren:** Smart enough to see the trap, and engineer enough to refuse it. He gives Washington one token assault for the record and saves the army he was told to spend. He's sacked for it.
+- **Lincoln:** Desperate, micromanaging via telegraph, politically hemorrhaging. Wants the rebel army destroyed, not driven off.

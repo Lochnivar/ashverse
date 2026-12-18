@@ -14,22 +14,30 @@
 ### The Match (1863 – March 1865) – FINAL LOCKED CANON
 
 **Overall Plausibility: 91% – LOCKED**  
-**Last Updated:** December 29, 2025
+**Last Updated:** December 15, 2026 (Western theater "Hold the West" merged, rows W1–W8, 7a/7b, 9a, 13, 13a; author-locked; source `edits/proposed-canon-western-theater-2026-12-14.md`)
 
 | # | Date | Event | Plausibility | Key consequence |
 |---|------|-------|--------------|-----------------|
 | 1 | 1 Jul 1863 | Lee dies of heart attack on Seminary Ridge | 94% | Longstreet assumes command |
 | 2 | 2–3 Jul 1863 | Meade's 36-hour freeze (caution + Lee-death confusion + army exhaustion + cavalry collapse + Washington telegraph delay) | 91% | Longstreet gets 36-hour head start |
-| 3 | Jul–Oct 1863 | Longstreet's 10-week Pennsylvania-Maryland raid (explicit strategy: "Preserve army, break Northern morale"; ANV ~55k strong) | 88% | "They're still here and we can't drive them out" |
-| 4 | Late Oct 1863 | Battle of Hagerstown ("Meade's Last Throw") – Meade corners Longstreet, bloodily repulsed, ~9k casualties | 90% | Last hope of decisive victory dies |
-| 5 | Aug 1, 1863 | Meade sacked "for want of aggression" - THE PANIC MOVE (Lincoln sacks immediately after Longstreet returns across to Virginia, panic reaction) → Warren appointed Aug 3 | 92% | "Even our best generals can't beat them" |
+| 3 | Jul 1863 (~3 weeks) | Harrisburg held as the only reliable Susquehanna crossing; Early raids Reading and returns; Washington diverts Meade's forces twice; Pickett's breakout (~Jul 12–13), bridges burned; Hood holds the South Mountain gaps; Potomac recrossed ~Jul 18–20 (ANV ~55k) | ~80% | "They took our capital, raided Reading, burned the bridges in our faces, and walked home" |
+| 4 | — | *(Battle of Hagerstown **deleted**, Dec 15, 2026. "Last hope dies" moves to the Meat-Grinder, Oct 1863.)* | — | — |
+| 5 | Aug 1, 1863 | Meade sacked - THE PANIC MOVE (no change of command while rebels are north of the Potomac; axe falls once they're across; resignation accepted) → Warren appointed Aug 3 ("This man fights") | 92% | "Even our best generals can't beat them" |
+| 5a | Oct 10–23, 1863 | Rappahannock–Rapidan "Fourteen Days" (revised Dec 16, 2026): Warren, an engineer who knows the line is unassailable, makes a token assault and withdraws; the withdrawal becomes a grind (~17.5k Union vs ~5.5k; mass desertion) | 88% | The collapse of morale and confidence, not the casualty count |
 | 6 | Jan 1864 | Hancock assumes permanent command of AoP (fully healthy, no Gettysburg wound) | 92% | Fresh hope |
 | 7 | Spring 1864 | Longstreet digs in on Rapidan-Rappahannock line, refuses battle, sends cavalry raids into Kentucky/Missouri | 90% | War moves to Northern soil again |
-| 7a | May 1864 | Sherman begins advance from Chattanooga (Western Theater - same as OTL) | 95% | Western Theater continues independently |
-| 7b | Jun–Jul 1864 | Sherman advances, Johnston retreats (Western Theater - similar to OTL) | 90% | Steady pressure toward Atlanta |
+| W1 | 4 Jul 1863 | Vicksburg surrenders (outside the POD's reach - as OTL); Port Hudson 9 Jul | 100% | Mississippi opens; "We took the Mississippi and lost Harrisburg" |
+| W2 | ~8 Jul 1863 (reaches Grant ~14–15 Jul) | **Hold order** to all Western commanders: hold until the East can be reinforced (Harrisburg/Reading panic; ~1-week Washington–Vicksburg lag) | — | West frozen; IX Corps returns east |
+| W3 | 10–16 Jul 1863 | Jackson falls to Sherman (momentum; Grant reads "hold" as starting after Jackson) | — | Grant obeys the letter of the order |
+| W4 | Fall 1863 | No Chickamauga, no Union Chattanooga. Bragg → **Richmond district** (separate garrison/reserve command + Davis's adviser); his troops east by the open East Tennessee railroad. **Johnston** takes the Army of Tennessee. **Breckinridge** retakes Jackson, presses toward the Big Black, stalls | — | Grant pinned at Vicksburg; Longstreet freed; Grant not promoted |
+| W5 | 12 Apr 1864 | **Fort Pillow** massacre (Forrest present in a minor role) | — | "Remember Fort Pillow"; Forrest remembered for nothing else |
+| W6 | Jan 1864 | Hold lifted with Hancock. **Reshuffle:** Rosecrans → Gulf ("smuggler coves" toward Mobile); **Sherman** given the offensive (Grant arranges it via Halleck); Grant stays at Vicksburg | — | Sherman "on deck" |
+| 7a | Spring 1864 | Sherman **takes Chattanooga** from Johnston's reduced army (OTL objective of 1863) | — | Delayed offensive begins |
+| 7b | Summer 1864 | Sherman's **guarded advance in a hurry** toward Atlanta (never cuts loose from the railroad; more frontal assaults; Wheeler raids the line) | — | Arrives late and understrength |
 | 8 | 14 Jun–14 Jul 1864 | Pickett's Lightning Raid (14k men mounted, 30 days actual raiding, newspapers report "FORTY DAYS OF TERROR!" - Pickett never corrects the myth). Hood takes Carlisle (second summer in a row - Longstreet's strategic objective). Field's division destroyed at Carlisle. Pickett escapes via improvised route, Kershaw saves the day. Casualties: ~650 (Pickett's Flying Corps) + ~550 (Field's division) = ~1,200 total. See `pickett-raid-canonical-timeline-2025-12-29.md` for detailed timeline. | 88% | Proves North cannot defend own territory, boosts peace movement |
 | 11 | 12 Jul 1864 | Hancock wounded on Susquehanna (stretcher scene with Armistead) while pursuing Pickett - commands from bed through March 1865 - THE WISDOM MOVE (Lincoln keeps Hancock despite wound and Pickett's success, prioritizes stability over perfection) | 91% | Last Northern hero falls; newspapers scream "the war is lost." Lincoln's full evolution: panic → caution → wisdom |
-| 9a | 17 Jul 1864 | Hood replaces Johnston (CSA seizes opportunity - Eastern success creates momentum, need aggressive action in West) | 87% | Press advantage while East is winning |
+| W7 | Jun–Jul 1864 | Pickett's raid pulls **Rosecrans + XIX Corps east by sea** (Gulf shrinks to naval blockade; Mobile holds) and Mississippi Valley detachments | — | Sherman hurt indirectly; Rosecrans builds the Potomac-line force |
+| 9a | 17 Jul 1864 | Hood replaces Johnston (CSA seizes opportunity - Eastern success creates momentum, need aggressive action in West; Hood went west early 1864, unwounded in NTL) | 87% | Press advantage while East is winning |
 | 9b | Aug–Nov 1864 | Siege of Atlanta (Sherman reaches suburbs, Hood defends - 4 months siege, never falls) | 88% | Ambiguous outcome - neither side wins decisively |
 | 10 | Aug–Dec 1864 | Winter of Despair – food riots in New York, draft resistance collapses, Copperhead mid-term victories | 92% | Political collapse |
 | 11 | Nov 1864 | McClellan elected on explicit peace platform | 95% | War now has expiration date |
@@ -38,8 +46,9 @@
 | 12a | 29 Jan 1865 | Sherman begins march to Appomattox (48k men, 550 miles, abandons Atlanta siege) | 95% | Last desperate attempt to save Grant |
 | 12b | 29 Jan–17 Feb 1865 | Sherman's march through Georgia/Tennessee/Virginia mountains (weather defeats him - slows from 18 mi/day to 8 mi/day) | 94% | Weather is the villain |
 | 12c | 17 Feb 1865 | Sherman realizes he won't make it in time (340 miles covered, 210 miles to go, 19 days elapsed) | 94% | Dawning horror |
-| 13 | Late Jan–Feb 1865 | Grant's Final Gamble (never promoted to general-in-chief, still Western commander, called east as last resort; acts via "legal fiction" – old orders + personal loyalty of ~65k men) | 88% | Last desperate throw |
-| 13a | 18–20 Feb 1865 | Battle of Appomattox Court House – Grant's desperate lunge at Richmond shattered; Grant surrenders in McLean House parlor, 20 Feb | 91% | Final military act fails |
+| W8 | Dec 1864–Jan 1865 | Lame-duck Lincoln posts Grant to **Sharpsburg** (raid-guard cover; river and rail via Cairo and the B&O), over Rosecrans's force (~35–40k). **Lincoln dangles the chance; he plans nothing.** | — | Grant in sight of the open Valley |
+| 13 | Late Jan–Feb 1865 | Grant's Final Gamble (never promoted to general-in-chief). Peace talks begin; Lincoln publicly orders a stand-down; **Grant goes anyway** ("legal fiction" – old orders). Up the Shenandoah toward Lynchburg; force grows to ~65k as garrisons and AoP units choose to follow. **Rosecrans obeys Washington out of resentment** (his reports become Lincoln's alibi) | 88% | Last desperate throw |
+| 13a | 18–20 Feb 1865 | Battle of Appomattox Court House – Longstreet intercepts Grant ~20 miles east of Lynchburg, before Sherman can converge; Grant's improvised army shattered; Grant surrenders in McLean House parlor, 20 Feb | 91% | Final military act fails |
 | 13b | 21 Feb 1865 | Sherman learns of Grant's defeat (messenger arrives, Sherman still 180 miles away) | 95% | Gut punch - 1,900 casualties for nothing |
 | 13c | 22 Feb 1865 | Longstreet grants safe passage to Sherman (honors word to Grant, war is over) | 94% | Honorable enemy - Sherman withdraws to Chattanooga |
 | 14 | 31 Mar 1865 | Treaty of Cincinnati signed by McClellan (Lincoln never signs it) | 95% | War officially ends |
@@ -80,15 +89,15 @@
 | 1902 | **The Handoff** – A fiery Confederate populist takes office as a Northern progressive finishes his term, both knowing abolition is coming. |
 | 1902–1908 | **The Abolition Era** – A Confederate "White Chief" and a Northern abolition supporter watch slavery die legally while both are trapped by the reality they helped create. |
 | 1905 | Final constitutional convention strikes all slavery clauses → full legal abolition |
-| 1905–1914 | Trade normalisation with Europe, "American Concord" triad begins (U.S., CSA, California) |
+| 1905–1914 | Trade normalisation with Europe; cooperation among the cousins grows (the Concord itself forms in 1917–19, with four members including Texas) |
 | 1908–1909 | **The Handoff** – A peak Hayseed Confederate president takes office as a Northern abolition supporter finishes his term, both knowing trade normalization is coming. |
 | 1909–1914 | **The Trade Normalization** – A protectionist Confederate populist and a trade-opening Northern Catholic president achieve the first real cooperation between their nations. |
 | 1914–1917 | **The WWI Neutrality** – A pro-trade Confederate Gentry president and a neutral Northern president try to stay out of a European war while both know they can't. |
-| 1914–1919 | European War (WWI analogue) – starts on schedule (July-August 1914), lasts longer (5 years vs 4), ends in exhaustion stalemate. No U.S. entry in 1917 – fractured U.S. has no army/money/political will |
-| 1917 | Zimmerman Telegram analogue → forces U.S., CSA, California into same war (first real cooperation) |
-| 1917–1920 | **The Zimmerman Telegram** – A pro-trade Confederate Gentry president and a preparedness-focused Northern president are forced into war together by a telegram neither wanted. |
-| 1893–1898 | **Hawaii Overthrow** – American planters overthrow Queen Liliʻuokalani (1893), Republic of Hawaii declared (1894). U.S. too weak to annex (no Spanish-American War). Japan circles |
-| 1905–1915 | **Hawaii Under Japanese Protection** – Japan makes move: quiet protectorate → full annexation. Hawaii becomes Japanese territory. Pearl Harbor becomes Japanese fleet anchorage |
+| 1914–1919 | European War – starts on schedule (July–August 1914). **No North American entry**: the USA is the Allies' arsenal and banker (private credit). **The Allies win on points ~1919**; moderate reparations; the Kaiser survives; diplomatic humiliation (revised Dec 17, 2026; see `world-building/reference/wwi-1914-1919.md`) |
+| 1917 | Zimmerman Telegram → **"the Concord is the message"**: a joint declaration of armed neutrality, not war; Texas joins reluctantly (price: the Concord makes Mexico stop the Villa raids) |
+| 1917–1920 | **The Zimmerman Telegram** – A pro-trade Confederate Gentry president (Underwood) and a preparedness Northern president (Wood) are forced into a common front, not a war, by a telegram neither wanted. |
+| 1880s–1910 | **Hawaii stays sovereign** – no US-backed overthrow; California (Spreckels) backs the monarchy with loans; **Treaty of Honolulu (~1909–10)**: mutually assured neutrality between California and Japan, Pearl Harbor Hawaiian-owned and servicing both (revised Dec 17, 2026) |
+| ~1909–1910 | **Japan buys the Philippines from Spain** – its price for the Treaty of Honolulu; financed by a tacitly California-approved private syndicate loan (revised Dec 17, 2026) |
 
 ### The Ashes (1920 – 1939) – Broad Strokes, Ends Exactly Where You Want
 
@@ -98,11 +107,12 @@
 | 1921–1926 | **The Concord Cooperation** – A pro-trade Confederate Gentry president and a "return to normalcy" Northern president achieve peak cooperation while both know it's fragile. |
 | 1926–1929 | **The Trade War** – A protectionist Confederate populist and a pro-trade Northern president watch the "Flickering Twenties" collapse into a trade war both helped create. |
 | 1929–1932 | **The Depression** – A "Every man a king" Confederate populist and an austerity-focused Northern president blame each other for an economic collapse neither can fix. |
-| 1920s | Great Depression hits the divided continent |
+| 1929– | Great Depression hits the divided continent (worsened by unrecouped private WWI loans on U.S. bank balance sheets) |
+| 1933–1934 | **Oregon and Washington join California** by negotiated treaty; California builds Bonneville and Grand Coulee |
 | 1932–1933 | **The Handoff** – A conservative Confederate Gentry president takes office as a Depression-blamed Northern president loses his election, both knowing the crisis is just beginning. |
 | 1933–1938 | **The Economic Concord** – An austerity-focused Confederate conservative and a New Deal Northern reformer achieve cooperation while both want different things from the same crisis. |
 | 1930s | Pacific tension rises (Japan, enabled by California oil) |
-| 1 Sep 1939 | Germany invades Poland (or NTL equivalent trigger) → newspapers scream again |
+| 1 Sep 1939 | Europe burns (trigger TBD in the WWII fresh-canvas rework) → newspapers scream again |
 | Sep 1939 | Final scene: a Fairfax and a Haskell on opposite sides of the continent read the same headline |
 
 **Note:** California has been independent since 1873. By 1920, it has been its own country for 47 years—the rich, smug, Pacific-facing youngest sibling who moved out early, didn't get involved in the family politics, and made it rich. By the time WW1 starts (1914), it has been independent for 41 years.
@@ -173,23 +183,23 @@ That's a **warning**.
 - **04:45** - First grey light (dawn begins)
 - **By 07:00** - Entire Confederate army in column heading north
 
-**July 3–8, 1863 (Phase 1 – Harrisburg occupation):**
-- **July 3, 14:00** - Harrisburg occupied (east bank ~50–55k). Early present July 3–5 only; **Early departs for Reading July 5.** Main body remains at Harrisburg. Meade holds west bank in strength (does **not** go to Baltimore).
-- **Key Events:** Foraging, Longstreet's proclamation, Reading raid as **planned contingency** (Early's division only).
+*(Revised Dec 15, 2026, author-locked. Working record: `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §2d. Key constraint: the Columbia–Wrightsville bridge was burned Jun 28, 1863, so **Harrisburg's bridges are the only reliable recrossing** of the lower Susquehanna.)*
 
-**July 4–5 (Phase 2):** Longstreet detaches Early (~5–6k) for Reading raid. Early **departs Harrisburg July 5.** Main body stays to lock Meade down.
+**July 3 (Phase 1 – Harrisburg occupation):**
+- **July 3, 14:00** - Harrisburg occupied (east bank ~50–55k). Longstreet holds the Market Street/Camelback and Cumberland Valley RR bridges and a **Camp Hill bridgehead**; burns the Rockville RR bridge. State Arsenal captured (resupply). **Meade invests Camp Hill from the west bank with his whole army** and does not cross east.
 
-**July 5–12 (Phase 3 – Early's raid):** Early marches to Reading (~60 mi), hits Reading ~July 7–8. **24–36 hours** at Reading (P&R Railroad targets; damage as permanent as Early can make it; point is political panic/force diversion). Withdraws SE to Lancaster, then toward York.
+**July 5–12 (Phase 2 – the race):** **Early's division (~5–6k)** raids **Reading** (~Jul 7–8, 24–36 hrs, P&R Railroad) and **returns along the east bank** to Harrisburg (~Jul 12). The question: can he get back before Meade is reinforced and dug in?
 
-**July 7–11 (Phase 4 – Meade's catch-22):** Meade splits force (60–70% at Harrisburg, 30–40% to York). March to York ~25–26 mi; vanguard July 8–9, main body strung out July 9–10.
+**July 8–11 (Phase 3 – Washington takes the bait twice):**
+- **Philadelphia panics**; reinforcements meant for Harrisburg are diverted there.
+- **Hampton's cavalry crosses at Columbia–Wrightsville by canal boat.** Washington believes it's Early. **Meade sees through it** and sends only a guard to York, but **Washington orders I/II/XI Corps + cavalry (~25–35k) south to crush Early.** Meade protests and is overruled.
+- **Jul 10–11:** **Hampton skirmishes Custer east of York; Hampton killed**, Fitz Lee promoted. The cavalry rides west.
 
-**July 10–11 (Phase 5 – York):** Early slips past piecemeal Union forces at York (feint Wrightsville, secondary roads). Escape ~July 11. Light casualties (~200–300). No pitched battle. **Cavalry clash at Wrightsville** (July 10–11): Meade's cavalry scouts Early; Longstreet sent Hampton (cavalry-heavy); Custer's dash kills Hampton; Fitz Lee promoted.
+**~July 12–13 (Phase 4 – the breakout):** **Pickett breaks through the thinned Camp Hill line.** The ANV crosses its own bridges, **burns them**, and marches west through Carlisle.
 
-**July 15–16 (Phase 6):** Pickett's breakthrough at Harrisburg (thinned garrison). ANV withdraws south through Cumberland Valley.
+**July 13–18 (Phase 5 – the race to the Potomac):** Down the Cumberland Valley (Shippensburg → Chambersburg → Hagerstown). **Meade concentrates at Gettysburg**; **Hood holds the South Mountain gaps** (Cashtown/Monterey). Fitz Lee's cavalry rides back through Gettysburg to rejoin.
 
-**July 12–14 (Phase 7):** Force reunion **west of Gettysburg.** Early first, then Longstreet's main body. Combined ANV south via South Mountain toward Potomac.
-
-**Late July–early Aug:** Potomac crossings; Hood matador; Meade sacked ~Aug 1; Warren appointed.
+**~July 18–20:** Potomac recrossed at Williamsport. **Aug 1:** Meade sacked; Warren appointed Aug 3. Hood's matador down the Shenandoah follows.
 
 **For brigade-level tactical detail on the POD Campaign, see:** `world-building/reference/pod-campaign/` (README + 3 parts). Parts aligned to DIALOGUE-PAGE / POD-CAMPAIGN-IMPLEMENTATION-PLAN.
 
@@ -198,7 +208,9 @@ That's a **warning**.
 ### **LOCKED CANON - 91% Plausibility**
 
 **Key Events:**
-- **Aug 1, 1863:** Meade sacked "for want of aggression" - THE PANIC MOVE (immediately after Longstreet returns across to Virginia) → Warren appointed Aug 3
+- **Aug 1, 1863:** Meade sacked - THE PANIC MOVE (immediately after Longstreet returns across to Virginia) → Warren appointed Aug 3
+- **Sep 1863:** Warren's reconnaissance in force (~3.5k); the engineer confirms the line can't be assaulted (the Warren Memorandum)
+- **Oct 10–23, 1863:** Fourteen Days' Meat-Grinder (revised Dec 16, 2026): a token assault at Kelly's Ford, then a pre-planned withdrawal that slow-walking corps commanders turn into a grind at the Rapidan fords and in the Wilderness (~17.5k Union vs ~5.5k Confederate, plus mass desertion). Last hope of decisive victory dies
 - **Jan 1864:** Hancock assumes permanent command of AoP (fully healthy, no Gettysburg wound)
 - **Spring 1864:** Longstreet digs in on Rapidan-Rappahannock line, refuses battle, sends cavalry raids into Kentucky/Missouri
 - **14 Jun–14 Jul 1864:** Pickett's Lightning Raid (14k men mounted, 30 days actual raiding)
@@ -208,7 +220,7 @@ That's a **warning**.
 
 **Lincoln's Learning Curve:**
 - **Panic (Meade sacking):** Immediate reaction after Longstreet returns to Virginia, "want of aggression" - teaches Lincoln: panic = weakness
-- **Caution (Warren):** More careful, but still reactive
+- **Caution (Warren):** Keeps a general who refused to waste the army, then sacks him slowly for it
 - **Wisdom (Hancock):** Keeps Hancock despite wound and Pickett's success, prioritizes stability over perfection
 
 ## IV. RAPPAHANNOCK-RAPIDAN CAMPAIGN (1863)
@@ -225,9 +237,11 @@ That's a **warning**.
 
 ### **LOCKED CANON - 87% Plausibility**
 
-**Key Events:**
-- **May 1864:** Sherman begins advance from Chattanooga (Western Theater - same as OTL)
-- **Jun–Jul 1864:** Sherman advances, Johnston retreats (Western Theater - similar to OTL)
+**Key Events:** *(revised Dec 2026 — "Hold the West"; see `canon-master-document.md` Western Theater)*
+- **Jul 1863–Jan 1864:** Western hold order; Chattanooga stays Confederate; Grant pinned at Vicksburg by Breckinridge
+- **Jan 1864:** hold lifted; Sherman given the offensive (Grant arranges it); Rosecrans to the Gulf
+- **Spring 1864:** Sherman takes Chattanooga from Johnston's reduced army
+- **Summer 1864:** guarded advance in a hurry toward Atlanta; Pickett's raid pulls Rosecrans/XIX Corps and Mississippi detachments east
 - **17 Jul 1864:** Hood replaces Johnston (CSA seizes opportunity - Eastern success creates momentum)
 - **Aug–Nov 1864:** Siege of Atlanta (Sherman reaches suburbs, Hood defends - 4 months siege, never falls)
 - **Jan 1865:** Sherman withdraws from Atlanta siege (peace negotiations beginning)
@@ -240,7 +254,7 @@ That's a **warning**.
 
 **Key Events:**
 - **25 Jan 1865:** Sherman receives Grant's telegram ("Making final attempt Richmond. Could use every man you can spare.")
-- **29 Jan 1865:** Sherman begins march to Appomattox (48k men, 550 miles, abandons Atlanta siege)
+- **29 Jan 1865:** Sherman begins march to Appomattox (48k men, 550 miles, abandons Atlanta siege) — **Grant's plan:** converge on Lynchburg via the Virginia & Tennessee Railroad while Grant comes up the Shenandoah
 - **29 Jan–17 Feb 1865:** Sherman's march through Georgia/Tennessee/Virginia mountains (weather defeats him - slows from 18 mi/day to 8 mi/day)
 - **17 Feb 1865:** Sherman realizes he won't make it in time (340 miles covered, 210 miles to go, 19 days elapsed)
 - **21 Feb 1865:** Sherman learns of Grant's defeat (messenger arrives, Sherman still 180 miles away)
@@ -278,6 +292,7 @@ That's a **warning**.
 6. **1905:** Constitutional convention - "We will not be Cuba again"
 
 ## VIII. HAWAII TIMELINE
+> **SUPERSEDED (Dec 17, 2026 author lock).** Hawaii stays **independent and neutral** under the **Treaty of Honolulu (~1909–10)**; Pearl Harbor is Hawaiian-owned and services both California and Japan. There is no 1893 overthrow and no Japanese protectorate or annexation. See `world-building/reference/california-pacific.md` §2a.
 
 ### **ASSERTED - 9/10 Likelihood (Not Locked)**
 
@@ -296,6 +311,7 @@ That's a **warning**.
 **Result:** By 1941, Pearl Harbor is Japanese, not American. No Pearl Harbor attack in NTL (Japan already controls it).
 
 ## IX. WWI TIMELINE (1914-1919)
+> **SUPERSEDED (Dec 17, 2026 author lock).** See `world-building/reference/wwi-1914-1919.md` (now canon). Entries below that conflict with it (any North American war entry) are void.
 
 ### **ASSERTED (Not Locked)**
 

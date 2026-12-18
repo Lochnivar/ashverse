@@ -5,6 +5,8 @@
 **Focus:** Meade's relief, Warren's appointment, army reorganization, initial positioning  
 **Date Created:** December 29, 2025
 
+> **Note (Dec 16, 2026, author-locked):** Warren hears "it means an attack" in August, and as the army's engineer he already doubts any assault on Longstreet's line can succeed. By September he knows it, and October becomes **one token assault and a planned withdrawal**. See `canon-master-document.md` §5 (character basis) and §5a. Later references here to Warren "must attack" describe Washington's expectation, not his plan.
+
 ## OVERVIEW
 
 Part 1 covers the political fallout from the POD Campaign and Warren's appointment to command the Army of the Potomac.
@@ -17,7 +19,7 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Key Context:** The POD Campaign humiliation (Harrisburg occupied, Reading destroyed, Longstreet escaped) creates political crisis requiring scapegoat. Meade pays the price.
 
-**Key Outcome:** Warren takes command of exhausted, demoralized army facing Longstreet's veterans dug in on fortified line. Political pressure demands fall offensive.
+**Key Outcome:** Warren takes command of an exhausted, demoralized army facing Longstreet's veterans dug in on a fortified line. Political pressure demands a fall offensive; the engineer in him already doubts one can work.
 
 **Other Parts:**
 - **Part 1:** This document - Meade's Fall & Warren's Rise (August)
@@ -31,7 +33,7 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Commander:** Lieutenant General James Longstreet
 
-**Strength:** ~67,000 men (all arms)
+**Strength:** ~55,000–58,000 men (all arms), plus Bragg's troops arriving in October *(revised Dec 15, 2026; division figures below pending recount)*
 
 **Position:** Fortifying defensive line from Fredericksburg to Gordonsville along Rappahannock-Rapidan rivers
 
@@ -62,8 +64,8 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 - Heth's Division: ~6,400 men
 - **Total:** ~19,000 men
 
-**Cavalry Corps (Hampton commanding after Stuart's demotion):**
-- Hampton's Brigade: ~1,800 sabers
+**Cavalry Corps (Fitzhugh Lee commanding; Hampton killed east of York, July 10–11):**
+- Hampton's former brigade: ~1,800 sabers
 - Fitzhugh Lee's Brigade: ~2,000 sabers
 - W.H.F. Lee's Brigade: ~1,700 sabers
 - Other brigades: ~3,500 sabers
@@ -139,7 +141,7 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Joint Committee Questions (Representative Wade leading):**
 
-**Wade:** "General Meade, you will explain how the rebel army occupied a Northern state capital for seven days without interference."
+**Wade:** "General Meade, you will explain how the rebel army occupied a Northern state capital for ten days without interference."
 
 **Meade:** "The Confederate army had a 36-hour head start from Gettysburg. By the time we reached—"
 
@@ -154,6 +156,10 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 **Wade:** "Prudent! PRUDENT! While you were being 'prudent,' they destroyed Reading's coal infrastructure! Twenty million dollars in damages!"
 
 **Meade (increasingly defensive):** "If the committee recalls, I assumed command only three days before Gettysburg. The army was—"
+
+**Meade (pressing on):** "And I had Longstreet corked at Harrisburg. I asked for every reinforcement you could send; they went to Philadelphia. When rebel cavalry crossed at Wrightsville, I told this department it was a feint. I was ordered to send three corps to York anyway. Pickett broke through the line those three corps had been holding."
+
+**Halleck (coldly):** "You had the larger army, General."
 
 **Stanton (cutting in):** "General, the President expected vigor. The country expected action. What they received was caution bordering on paralysis."
 
@@ -174,6 +180,8 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 > It is done. I have been made the scapegoat for Pennsylvania. They needed someone to blame for Longstreet's escape, and I was convenient. The Joint Committee tore into me like wolves - Wade practically frothed at the mouth accusing me of cowardice. Stanton sat there nodding along. Even Lincoln, whom I thought might show some understanding, threw me to them.
 >
 > The truth is I did everything I could with the army I had. Lee was dead - we didn't even know that! - and Longstreet moved with a speed I did not think possible. By the time I understood what was happening, he was 40 miles ahead. Should I have charged blindly after him? Risked the entire army on speculation?
+>
+> And at Harrisburg I had him. He held the only bridges, and I held the only ground he could break out onto. Twice I told Washington what Longstreet was doing, and twice Washington overruled me: first the reinforcements to Philadelphia, then three corps to York to chase a cavalry brigade. I put my objections in writing. I have offered my resignation again, and this time they have accepted it.
 >
 > But these are not questions they want answered. They want blood. They want someone's head on a pike to show the country they take Pennsylvania seriously.
 >
@@ -233,9 +241,9 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Stanton:** "Hancock is the obvious choice. II Corps commander, fought brilliantly at Gettysburg, aggressive, beloved by the men."
 
-**Halleck:** "But he was wounded at Gettysburg July 1. Is he recovered enough?"
+**Halleck:** "He's healthy enough. But he's a Democrat, and everyone knows it."
 
-**Seward:** "More importantly, he's been vocal about his dislike of political generals. The Radicals will hate him."
+**Seward:** "And we face an election next year. Hand the army to a Democrat and if he wins, the Democrats will run him; if he loses, they'll say we set him up. Also, he's been vocal about his dislike of political generals. The Radicals will hate him."
 
 **Lincoln:** "File Hancock as 'backup.' Who else?"
 
@@ -251,7 +259,7 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Lincoln:** "What about Sherman? He's in the West, done well at Vicksburg."
 
-**Halleck:** "Grant needs Sherman. We pull him, we risk losing momentum in Tennessee."
+**Halleck:** "Grant's army is frozen at Vicksburg under the hold order. We can't move Sherman east without explaining why we're holding the West at all."
 
 **Stanton:** "Besides, Sherman has that... intensity. The newspapers would eat him alive."
 
@@ -267,29 +275,33 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 **Lincoln:** "Chancellorsville was enough. Next."
 
+**Stanton:** "Sedgwick? He's senior."
+
+**Halleck:** "He's already told me he doesn't want it. And every corps commander in that army stood at Harrisburg and watched Longstreet walk away. Pick any of them and the papers will ask why we're promoting the men who lost Pennsylvania."
+
 **OPTION 5: Gouverneur Kemble Warren**
 
 **Halleck (tentatively):** "What about Warren?"
 
-**Stanton:** "The engineer? He's a corps commander."
+**Stanton:** "The engineer? He's only a brigadier. Meade's chief engineer."
 
-**Halleck:** "V Corps commander, and he saved Little Round Top at Gettysburg. Very aggressive, very competent. Age 33."
+**Halleck:** "He was the senior officer at the Potomac when Longstreet got back across. He watched it happen, and his reports read like a man who wanted to stop him. Very aggressive, very competent. Age 33."
 
 **Seward:** "Thirty-three?! That's young for army command."
 
 **Lincoln:** "Napoleon was younger. What else?"
 
-**Halleck:** "Engineer background - understands terrain and logistics. Little Round Top made him a hero. Politically clean - no ties to Copperheads, no history of insubordination. The Radicals will love him because he's fresh blood."
+**Halleck:** "Engineer background - understands terrain and logistics. Politically clean - no ties to Copperheads, no history of insubordination. The Radicals will love him because he's fresh blood, and because he's the one man on that river who wanted to fight."
 
-**Stanton:** "Can he command an army?"
+**Stanton:** "Can he command an army? He's never commanded so much as a division."
 
-**Halleck:** "He commanded a corps adequately. With aggressive subordinates like Hancock, he might work."
+**Halleck:** "We'd promote him, major general. With aggressive subordinates like Hancock, he might work."
 
 **Lincoln:** "Aggressive, you say?"
 
 **Halleck:** "Very. Sometimes recklessly so. But that's what you want, isn't it? After Meade's caution?"
 
-**Lincoln (long pause):** "We need aggression. We need someone the Radicals will support. We need a hero from Gettysburg. Warren checks all boxes."
+**Lincoln (long pause):** "Rank I can give him. Experience I can't, but experience is what we've had for two years, and look where it's put us. This man fights. Warren checks all boxes."
 
 **Stanton:** "It's a risk."
 
@@ -297,7 +309,7 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 
 ### 14:00 - THE OFFER SENT
 
-**Telegraph to Major General Gouverneur K. Warren, V Corps, Army of the Potomac:**
+**Telegraph to Brigadier General Gouverneur K. Warren, Chief Engineer, Army of the Potomac:**
 
 > GENERAL WARREN - THE PRESIDENT REQUESTS YOUR IMMEDIATE PRESENCE IN WASHINGTON FOR CONSULTATION ON IMPORTANT ARMY MATTERS. DEPART AT ONCE.
 >
@@ -316,29 +328,31 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 - President Lincoln
 - Secretary Stanton
 - General Halleck
-- Major General Gouverneur K. Warren
+- Brigadier General Gouverneur K. Warren
 
 **Lincoln (standing, shaking Warren's hand):**
 > "General Warren, thank you for coming so quickly. I'll be direct: We've relieved General Meade. We need a new commander for the Army of the Potomac. We're offering you the position."
 
-**Warren (stunned):** "Mr. President, I— I'm honored, but I'm only a corps commander. There are more senior—"
+**Warren (stunned):** "Mr. President, I— I'm honored, but I'm only a brigadier. Every corps commander in that army outranks me—"
 
-**Lincoln:** "Senior officers who lost Pennsylvania. We need fresh blood. We need aggression. Most of all, we need someone the country can believe in. Your actions at Little Round Top saved that battle. The newspapers made you a hero. The army respects you. That's what we need."
+**Lincoln:** "Senior officers who lost Pennsylvania. We need fresh blood. We need aggression. Most of all, we need someone the country can believe in. You were on that river when Longstreet crossed. Your dispatches are the only ones from that army that sound angry about it. That's what we need. You'll have your second star today."
 
-**Stanton:** "The country needs to see that this administration rewards results, not seniority. You delivered results at Gettysburg."
+**Stanton:** "The country needs to see that this administration rewards fight, not seniority."
 
-**Warren:** "Sir, commanding a corps and commanding an army are very different—"
+**Warren:** "Sir, scouting a river and commanding an army are very different—"
 
 **Lincoln:** "I'm aware. You'll have good subordinates. Hancock will support you. So will Sedgwick. But I need you to understand something very clearly."
 
 **Lincoln (sitting, gesturing Warren to sit):**
-> "General, we cannot afford another Pennsylvania. We cannot afford another Harrisburg. We cannot afford to let Longstreet sit on that river unmolested while the Copperheads scream for peace. The country is exhausted. Our party faces midterm elections in 1864. If we don't show results - OFFENSIVE results - before winter, we may lose Congress. And if we lose Congress, we lose the war."
+> "General, we cannot afford another Pennsylvania. We cannot afford another Harrisburg. We cannot afford to let Longstreet sit on that river unmolested while the Copperheads scream for peace. The country is exhausted. Our party faces the election in 1864. If we don't show results - OFFENSIVE results - before winter, we may lose Congress. And if we lose Congress, we lose the war."
 
 **Warren:** "You're asking me to attack."
 
-**Lincoln:** "I'm ordering you to attack. Before the leaves fall. I don't care if Longstreet is dug in. I don't care if the odds are unfavorable. We MUST show the North that this army can still fight, can still WIN. Do you understand?"
+**Lincoln:** "I'm asking you to understand what the country has seen this summer. It watched a rebel army take its state capital. It watched them raid Reading. It watched them burn the bridges in our faces and walk home, and not one Northern army could touch them. The country has to see this army win before winter. How you do that, General, is yours to decide. But you see the shape of it."
 
-**Warren (quietly):** "I understand, sir."
+**Warren (quietly, after a long moment):** "I see it, sir. It means an attack."
+
+**Lincoln:** "I won't tell you how to fight. I'll only tell you what the country needs."
 
 **Stanton:** "You'll have priority for reinforcements. Whatever you need - men, artillery, supplies. But you must deliver an offensive. A SUCCESSFUL offensive."
 
@@ -389,12 +403,12 @@ Part 1 covers the political fallout from the POD Campaign and Warren's appointme
 ### 14:00 - ANNOUNCEMENT TO THE PRESS
 
 **Stanton's Statement:**
-> "The President is pleased to announce the appointment of Major General Gouverneur K. Warren as commander of the Army of the Potomac. General Warren, hero of Little Round Top and one of the army's most aggressive and capable officers, will bring renewed offensive spirit to our forces. The administration expects great things from General Warren and from the army under his command."
+> "The President is pleased to announce the appointment of Major General Gouverneur K. Warren as commander of the Army of the Potomac. General Warren, who stood on the Potomac as the enemy escaped and has never accepted that escape, and one of the army's most aggressive and capable officers, will bring renewed offensive spirit to our forces. The administration expects great things from General Warren and from the army under his command."
 
 ### NORTHERN NEWSPAPER REACTIONS (August 4 editions):
 
 **New York Times:**
-> "WARREN APPOINTED - Little Round Top Hero to Lead Army of Potomac"
+> "WARREN APPOINTED - Army's Engineer, 33, Vaulted Over Corps Commanders to Lead Army of Potomac"
 > "Young, Aggressive General to Replace Cautious Meade"
 
 **Harper's Weekly:**
@@ -517,7 +531,7 @@ Warren spends all day riding through the army's camps, observing conditions, tal
 >
 > **XII Corps (Slocum):** Small but solid. 9,000 effectives. Good for flanking operations or secondary efforts.
 >
-> **Cavalry (Pleasonton):** 12,000 sabers but scattered. Hampton and Fitzhugh Lee have been outmaneuvering us. Need to concentrate cavalry for better effect.
+> **Cavalry (Pleasonton):** 12,000 sabers but scattered. Fitzhugh Lee's cavalry has been outmaneuvering us. Need to concentrate cavalry for better effect.
 >
 > **Total Effectives:** ~96,000 infantry/artillery, ~12,000 cavalry = ~108,000 all arms
 >
@@ -691,11 +705,11 @@ Warren spends all day riding through the army's camps, observing conditions, tal
 **August 20 - Major Cavalry Action at Kelly's Ford**
 
 **Union Force:** Buford's division (~3,000 sabers)
-**Confederate Force:** Hampton's brigade (~1,800 sabers)
+**Confederate Force:** Hampton's former brigade (~1,800 sabers)
 
 **Action:**
 - Buford attempts to cross Kelly's Ford to scout Confederate positions
-- Hampton's cavalry screens, falls back slowly
+- Confederate cavalry screens, falls back slowly
 - Buford pushes 2 miles south of ford
 - Discovers extensive Confederate entrenchments on hills beyond ford
 - Confederate artillery opens fire, drives Buford back
@@ -818,7 +832,7 @@ Warren spends all day riding through the army's camps, observing conditions, tal
 
 ### CONFEDERATE ARMY STATUS
 
-**Strength:** ~67,000 all arms
+**Strength:** ~55,000–58,000 all arms
 
 **Position:** Fortified line along Rappahannock-Rapidan rivers, Fredericksburg to Gordonsville
 
@@ -838,7 +852,7 @@ Warren spends all day riding through the army's camps, observing conditions, tal
 
 **The Setup:**
 - Union political pressure demands offensive action
-- Warren has numbers (126,000 vs 67,000) but quality is mixed
+- Warren has numbers (126,000 vs ~57,000) but quality is mixed
 - Longstreet has fortified defensive line and veteran army
 - Both sides know major battle coming in October
 - Weather window: September-November before winter
@@ -869,7 +883,7 @@ Warren spends all day riding through the army's camps, observing conditions, tal
 
 **Army Strength (End of August):**
 - Union: ~126,000 men (60% veteran, 40% garrison/green)
-- Confederate: ~67,000 men (80%+ veteran)
+- Confederate: ~55,000–58,000 men (80%+ veteran)
 
 **The Foundation:**
 By August 31, the stage is set for disaster:

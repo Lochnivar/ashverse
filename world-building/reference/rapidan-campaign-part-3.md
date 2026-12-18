@@ -5,20 +5,22 @@
 **Focus:** Warren's disastrous fall offensive - three separate killing grounds  
 **Date Created:** December 29, 2025
 
+> **⚠ SUPERSEDED IN PART (Dec 16, 2026, author-locked; replaces the Dec 15 note):** October is **one token assault and two fighting withdrawals**, not fourteen days of repeated assaults. **Kelly's Ford (Oct 10–12)** is lip service, an "I tried" (~3,500 Union / ~1,000 CS). Warren has already planned the withdrawal. The corps commanders who outrank him **slow-walk it**, so the **Rapidan fords (Oct 14–17, ~7,000 / ~2,500)** and the **Wilderness (Oct 18–23, ~7,000 / ~2,000)** become grinds as Longstreet's mobile reserve and Hood strike disengaging columns. **Total ~17,500 Union / ~5,500 CS**, then mass desertion (Mud March pattern). The day-by-day assault narrative and all figures below are **pre-revision and await rewrite**. **Authoritative:** `canon-master-document.md` §5a; `rapidan-campaign-index.md`.
+
 ## OVERVIEW
 
 Part 3 covers the catastrophic two-week offensive that destroyed Warren's credibility and shattered the Army of the Potomac's morale.
 
 **The Fourteen Days:**
 - **October 10-13:** Rappahannock Killing Ground (Kelly's Ford sector)
-- **October 14-17:** Rapidan Killing Ground (Culpeper sector)
-- **October 18-23:** Occoquan Killing Ground (Germanna Ford sector)
+- **October 14-17:** Rapidan Killing Ground (Raccoon and Morton's Fords, south of Culpeper)
+- **October 18-23:** Wilderness Killing Ground (Germanna Ford sector)
 
 **The Pattern:** Warren attacks in three successive waves, each time against prepared Confederate positions, each time with catastrophic casualties.
 
 **Total Casualties (14 Days):**
 - Union: ~28,000 (killed, wounded, missing, captured)
-- Confederate: ~7,000
+- Confederate: ~9,000
 
 **Outcome:** Warren's army reduced to "a bloody stump," Northern morale collapses, stage set for peace movement surge.
 
@@ -70,7 +72,7 @@ Part 3 covers the catastrophic two-week offensive that destroyed Warren's credib
 - First Corps (Hood): ~18,500
 - Second Corps (Ewell): ~18,200
 - Third Corps (Hill): ~18,400
-- Cavalry (Hampton): ~6,900 sabers
+- Cavalry (Fitz Lee): ~6,900 sabers
 
 **Defensive Status:**
 - Fortifications: ~90% complete
@@ -111,7 +113,7 @@ Part 3 covers the catastrophic two-week offensive that destroyed Warren's credib
 - **Forces:** V, VI Corps (~32,000 men)
 - **Expected Result:** Exploit Longstreet's commitment to Phase 1 defense
 
-**PHASE 3 (October 18-23): Occoquan Killing Ground**
+**PHASE 3 (October 18-23): Wilderness Killing Ground**
 - **Objective:** Break through Germanna Ford/eastern sector
 - **Forces:** XI, XII Corps + available reserves (~25,000 men)
 - **Expected Result:** Final push if Phases 1-2 don't achieve breakthrough
@@ -772,7 +774,7 @@ Part 3 covers the catastrophic two-week offensive that destroyed Warren's credib
 - V Corps: ~15,000 → ~7,600 effective (49% casualties)
 - VI Corps: ~17,000 → ~9,200 effective (46% casualties)
 
-## OCTOBER 18-23, 1863: THE OCCOQUAN KILLING GROUND
+## OCTOBER 18-23, 1863: THE WILDERNESS KILLING GROUND
 
 ### OCTOBER 18 - WARREN'S FINAL GAMBIT
 
@@ -936,29 +938,29 @@ Each day:
 **Evening, October 23:**
 
 **Warren to Washington:**
-> I am halting offensive operations. XI and XII Corps are combat-ineffective. Total casualties October 10-23: approximately 58,000. The Army of the Potomac is no longer capable of offensive operations. Requesting permission to withdraw to defensive positions north of Rappahannock.
+> I am halting offensive operations. XI and XII Corps are combat-ineffective. Total casualties October 10-23: approximately 28,000. The Army of the Potomac is no longer capable of offensive operations. Requesting permission to withdraw to defensive positions north of Rappahannock.
 
 **No response from Washington (Lincoln/Stanton conferring about Warren's relief)**
 
-### OCTOBER 18-23: OCCOQUAN KILLING GROUND - FINAL TALLY
+### OCTOBER 18-23: WILDERNESS KILLING GROUND - FINAL TALLY
 
 **Duration:** 6 days (October 18-23)
 
 **Union Casualties:**
-- October 19: ~5,200
-- October 20-23: ~10,000
-- **Total:** ~15,200
+- October 19: ~2,500
+- October 20-23: ~3,500
+- **Total:** ~6,000
 
 **Confederate Casualties:**
-- October 19: ~1,100
-- October 20-23: ~2,380
-- **Total:** ~3,480
+- October 19: ~1,000
+- October 20-23: ~1,500
+- **Total:** ~2,500
 
-**Casualty Ratio:** 4.4:1 in favor of defense
+**Casualty Ratio:** 2.4:1 in favor of defense
 
 **Units Wrecked:**
-- XI Corps: ~12,000 → ~6,800 effective (43% casualties)
-- XII Corps: ~11,000 → ~6,400 effective (42% casualties)
+- XI Corps: ~12,000 → ~8,800 effective (27% casualties)
+- XII Corps: ~11,000 → ~8,200 effective (25% casualties)
 
 ## THE FOURTEEN DAYS' MEAT-GRINDER: FINAL ACCOUNTING
 
@@ -967,40 +969,40 @@ Each day:
 **UNION CASUALTIES BY PHASE:**
 
 **Phase 1 - Rappahannock Killing Ground (Oct 10-12):**
-- I Corps: ~7,200 casualties (51% loss rate)
-- II Corps: ~7,600 casualties (47% loss rate)
-- III Corps: ~5,800 casualties (45% loss rate)
-- **Subtotal:** ~20,600
+- I Corps: ~4,400 casualties (31% loss rate)
+- II Corps: ~4,600 casualties (28% loss rate)
+- III Corps: ~3,500 casualties (27% loss rate)
+- **Subtotal:** ~12,500
 
 **Phase 2 - Rapidan Killing Ground (Oct 14-17):**
-- V Corps: ~7,400 casualties (49% loss rate)
-- VI Corps: ~7,800 casualties (46% loss rate)
-- **Subtotal:** ~15,200
+- V Corps: ~4,600 casualties (30% loss rate)
+- VI Corps: ~4,900 casualties (29% loss rate)
+- **Subtotal:** ~9,500
 
-**Phase 3 - Occoquan Killing Ground (Oct 18-23):**
-- XI Corps: ~5,200 casualties (43% loss rate)
-- XII Corps: ~4,600 casualties (42% loss rate)
-- **Subtotal:** ~9,800
+**Phase 3 - Wilderness Killing Ground (Oct 18-23):**
+- XI Corps: ~3,200 casualties (27% loss rate)
+- XII Corps: ~2,800 casualties (25% loss rate)
+- **Subtotal:** ~6,000
 
-**TOTAL UNION CASUALTIES:** ~45,600
-- Killed: ~9,100
-- Wounded: ~32,200
-- Missing/Captured: ~4,300
+**TOTAL UNION CASUALTIES:** ~28,000
+- Killed: ~5,600
+- Wounded: ~19,700
+- Missing/Captured: ~2,700
 
 **CONFEDERATE CASUALTIES BY PHASE:**
 
-**Phase 1 - Rappahannock Killing Ground (Oct 10-12):** ~5,010
+**Phase 1 - Rappahannock Killing Ground (Oct 10-12):** ~3,500
 
-**Phase 2 - Rapidan Killing Ground (Oct 14-17):** ~4,770
+**Phase 2 - Rapidan Killing Ground (Oct 14-17):** ~3,000
 
-**Phase 3 - Occoquan Killing Ground (Oct 18-23):** ~3,480
+**Phase 3 - Wilderness Killing Ground (Oct 18-23):** ~2,500
 
-**TOTAL CONFEDERATE CASUALTIES:** ~13,260
-- Killed: ~2,650
-- Wounded: ~10,380
-- Missing: ~230
+**TOTAL CONFEDERATE CASUALTIES:** ~9,000
+- Killed: ~1,800
+- Wounded: ~7,000
+- Missing: ~200
 
-**OVERALL CASUALTY RATIO:** 3.4:1 in favor of defense
+**OVERALL CASUALTY RATIO:** ~3.1:1 in favor of defense
 
 **OVERALL RESULT:** Complete Union defeat
 - Zero permanent gains anywhere
@@ -1012,32 +1014,32 @@ Each day:
 
 **Union Army of the Potomac:**
 - Strength October 10: ~123,000
-- Losses October 10-23: ~45,600
-- **Strength October 23:** ~77,400
+- Losses October 10-23: ~28,000
+- **Strength October 23:** ~95,000
 
-**Effective Combat Strength:** Much lower (~50,000-55,000) due to:
+**Effective Combat Strength:** Much lower (~65,000-70,000) due to:
 - Demoralization
 - Exhaustion
 - Disorganization
 - Loss of officers (very high)
 
 **Corps Status (October 23):**
-- I Corps: ~6,800 effective (destroyed as fighting force)
-- II Corps: ~8,400 effective (badly damaged)
-- III Corps: ~7,200 effective (badly damaged)
-- V Corps: ~7,600 effective (badly damaged)
-- VI Corps: ~9,200 effective (badly damaged)
-- XI Corps: ~6,800 effective (destroyed as fighting force)
-- XII Corps: ~6,400 effective (destroyed as fighting force)
+- I Corps: ~9,700 effective (shattered)
+- II Corps: ~11,600 effective (badly damaged)
+- III Corps: ~9,400 effective (badly damaged)
+- V Corps: ~10,500 effective (badly damaged)
+- VI Corps: ~12,100 effective (badly damaged)
+- XI Corps: ~8,800 effective (shattered)
+- XII Corps: ~8,200 effective (shattered)
 - Cavalry: ~14,000 (relatively intact - not heavily engaged)
 - Artillery Reserve: ~11,000 (intact but many batteries depleted ammunition)
 
 **Confederate Army of Northern Virginia:**
 - Strength October 10: ~62,000
-- Losses October 10-23: ~13,260
-- **Strength October 23:** ~48,740
+- Losses October 10-23: ~9,000
+- **Strength October 23:** ~53,000
 
-**Effective Combat Strength:** ~45,000 (high morale despite casualties)
+**Effective Combat Strength:** ~50,000 (high morale despite casualties)
 
 **Status:** Defensive victory, line intact, morale high
 
@@ -1121,15 +1123,15 @@ Each day:
 **Duration:** October 10-23, 1863 (14 days)
 
 **Three Killing Grounds:**
-1. Rappahannock (Oct 10-12): ~20,600 Union casualties
-2. Rapidan (Oct 14-17): ~15,200 Union casualties
-3. Occoquan (Oct 18-23): ~9,800 Union casualties
+1. Rappahannock (Oct 10-12): ~12,500 Union casualties
+2. Rapidan (Oct 14-17): ~9,500 Union casualties
+3. Wilderness (Oct 18-23): ~6,000 Union casualties
 
 **Total Casualties:**
-- Union: ~45,600 (28% of army)
-- Confederate: ~13,260 (21% of army)
+- Union: ~28,000 (23% of army)
+- Confederate: ~9,000 (15% of army)
 
-**Casualty Ratio:** 3.4:1 in favor of defense
+**Casualty Ratio:** ~3.1:1 in favor of defense
 
 **Result:**
 - Complete Union failure

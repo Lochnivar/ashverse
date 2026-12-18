@@ -1,6 +1,6 @@
 # European War 1939 Trigger
 
-**Status:** LOCKED CANON  
+**Status:** ~~LOCKED CANON~~ **SUPERSEDED BY DEFAULT (Dec 17, 2026)**: the author's ground rule voids all prior WWII canon pending a fresh-canvas rework. Nothing here is canon unless explicitly brought back.  
 **Date Created:** December 27, 2025  
 **Plausibility:** 82-86%
 

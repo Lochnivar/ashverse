@@ -1,5 +1,7 @@
 # POD Campaign - Detailed Timelines
 
+> **Updated Dec 15, 2026 (author-locked):** Part 3 rewritten to the revised sequence. Authoritative summary: `canon-master-document.md` §3.
+
 **Campaign:** Point of Divergence Campaign (July 1-31, 1863)  
 **Status:** Master Reference Documents - Brigade-Level Detail  
 **Date Created:** December 9, 2025
@@ -43,16 +45,16 @@ These three documents provide **brigade-by-brigade tactical detail** for the POD
 
 ---
 
-### Part 3: Reading Raid & Return (July 5-~July 14, 1863)
+### Part 3: The Reading Raid, the Breakout, and the Race to the Potomac (July 5-20, 1863)
 **File:** `part-03-reading-raid-return.md`  
-**Coverage:** **Early's division only** to Reading (24-36 hrs); political panic/force diversion; Meade's catch-22 (splits between Harrisburg and York); Early **slips past** York (July 10-11); **cavalry clash at Wrightsville** (Hampton killed, Fitz Lee promoted); **Pickett's breakthrough at Harrisburg** (July 15-16); **reunion west of Gettysburg** (~July 12-14).  
-**Key Detail:** Early's raid (P&R Railroad targets; damage as permanent as Early can make it); no pitched Battle of York; Meade at Harrisburg then split; return march and Potomac crossings.
+**Coverage:** Harrisburg held as the only reliable Susquehanna crossing (Wrightsville bridge burned Jun 28). **Early's division** raids Reading (~30 hrs) and **returns to Harrisburg**. **Washington diverts Meade twice:** reinforcements to Philadelphia; I/II/XI Corps to York after **Hampton's deception crossing at Wrightsville** (Hampton killed east of York, July 11; Fitz Lee succeeds). **Pickett's breakout** (July 13); the Harrisburg bridges burned. Race down the Cumberland Valley; Meade concentrates at Gettysburg; **Hood holds the South Mountain gaps**; Potomac recrossed at Williamsport July 18-20.  
+**Key Detail:** the race between Early's clock and Meade's; York is the distraction, not a battle. **Status: DRAFT; details marked (proposed) await author review.**
 
 **Use For:**
-- Writing Reading/York scenes (Chapters 6-7)
-- Early's raid, Meade's catch-22, York slip-past
-- Cavalry clash at Wrightsville (Custer/Hampton/Fitz Lee)
-- Pickett at Harrisburg, reunion west of Gettysburg
+- Writing Reading, Columbia/Wrightsville, and breakout scenes (Chapters 6-7)
+- Early's raid and return; Washington's two diversions; Meade overruled
+- Hampton's crossing and death (Custer/Hampton/Fitz Lee)
+- Pickett's breakout; the bridges burning; Hood at the gaps
 - Return march and Potomac crossings
 
 ---
@@ -77,11 +79,11 @@ These detailed documents **complement** the master timeline:
 **Harrisburg Occupied:** July 3, 14:00  
 **Early departs for Reading:** July 5  
 **Early at Reading:** ~July 7-8 (24-36 hours; political/force-diversion focus)  
-**Meade's catch-22:** Splits force (Harrisburg + York); July 7-11  
-**Early slips past York:** July 10-11 (light casualties); cavalry clash at Wrightsville (Hampton killed, Fitz Lee promoted)  
-**Pickett's breakthrough at Harrisburg:** July 15-16  
-**Reunion west of Gettysburg:** ~July 12-14  
-**Return to Virginia:** Late July-early Aug (Potomac crossings; Meade sacked ~Aug 1)
+**Washington's diversions:** Philadelphia (July 8-10); I/II/XI Corps to York (ordered July 10)  
+**Hampton crosses at Wrightsville:** night July 10-11; killed east of York July 11 (Fitz Lee promoted)  
+**Early back at Harrisburg:** ~July 12; **Pickett's breakout:** July 13 (bridges burned)  
+**Hood holds the South Mountain gaps:** July 15-18  
+**Return to Virginia:** Potomac recrossed at Williamsport July 18-20; Meade sacked Aug 1
 
 **All times and dates are LOCKED CANON.**
 
@@ -122,7 +124,7 @@ All three parts provide detailed reference for:
 
 - **All three parts complete and canon-locked**
 - **Lee's death time corrected to ~22:30 p.m., July 1**
-- **POD campaign implementation (Jan 2026):** Meade stays west bank; Early-only Reading raid; no Battle of York (Early slips past York); cavalry clash at Wrightsville; Pickett at Harrisburg; reunion west of Gettysburg
+- **Revised Dec 15, 2026 (author-locked):** Early returns to Harrisburg; Washington diverts Meade twice; Hampton killed east of York; Pickett breaks out July 13; bridges burned; Hood holds the gaps; Potomac July 18-20. Part 3 rewritten (draft).
 - **Ready for writing reference**
 
 ---

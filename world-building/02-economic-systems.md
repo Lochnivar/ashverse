@@ -15,6 +15,7 @@
 **Reference:** For detailed raid catalog, see `world-building/reference/northern-raids-index.md` (split into Phase 1 and Phase 2 files).
 
 ## I. THE FOUR HORSEMEN OF SLAVERY'S APOCALYPSE
+> **SUPERSEDED (Dec 17, 2026 author lock).** Sections I–VI are replaced by `world-building/reference/slavery-death-four-horsemen.md` (Red = Blockade, Black = Glut as a lost market, Pale = Raid & Flight, White = the Creditor; imports ~100–150k; free-womb law 1894; uncompensated abolition 1905 under Vardaman) and `world-building/reference/caste-not-terror.md`. The text below is kept for reference; where it disagrees, the reference files win.
 
 ### Overview
 
@@ -507,6 +508,7 @@ There are no true state hold-outs after 1905. Mississippi tried to be the last r
 - This instantly turns Mississippi slavery into convict leasing while keeping the original law technically on the books.
 
 ## VII. NIGHT RIDERS & FORREST (1875-1877)
+> *Open conflict (logged Dec 16, 2026): Night Rider dates are 1875–1877 here but 1877–1880 in the master document. Author to pick one.* Context: Richmond crushes them because brutality costs trade **and labor** (caste, not terror).
 
 **Status:** LOCKED CANON
 

@@ -86,6 +86,13 @@ in cooperation with the Joint USAâ€“CSA Historical Commission
 - Obsessed with genealogical purity and archival discipline
 - **Key:** He never breaks character - he's completely serious, which makes the absurdity funnier
 
+### Moral Posture: Declines to Reassure *(added Dec 16, 2026)*
+- He **knows** the moral cost of slavery; he simply considers restating it beneath a historian. The verdict was settled long ago; his job is the arithmetic.
+- His abrasiveness is a choice of manner, not a blind spot: he won't hold the reader's hand, because reassurance would be pandering.
+- **Signature line (sets the posture once, early in the compendium):**
+  > "The moral question was settled before the present author was born, and he declines to waste the reader's time relitigating it. What remains is the arithmetic."
+- After this, his dry ledger language (escapees as "labor loss," etc.) reads as deliberate reticence, not callousness. The novels supply the human cost he leaves out; that gap is where the reader sees the author standing apart from him.
+
 ### Family Connection
 - **Fairfax-Lockwood line** - Descending from the unimpeachable Northern Neck proprietary
 - Reinforced by the Sequoyah cadastral records

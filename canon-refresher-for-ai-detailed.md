@@ -4,6 +4,8 @@
 **Purpose:** Quick reference for AI assistants - essential facts only  
 **Status:** LIVING DOCUMENT - Update when major canon locks
 
+> **Dec 17, 2026 blanket lock:** treaty articles and re-enslavement, the Four Horsemen revision, caste not terror, Native nations, California and the Pacific, and the WWI rework are now canon. Authoritative files: `world-building/reference/{treaty-of-cincinnati-articles,treaty-of-cincinnati-reenslavement,slavery-death-four-horsemen,caste-not-terror,native-nations-sequoyah,california-pacific,wwi-1914-1919}.md`. **All earlier WWI and WWII canon is superseded by default** (WWII rework pending). Where this refresher disagrees with those files, they win.
+
 **Word Count:** ~3,500 words (streamlined from 7,000+)
 
 ## CRITICAL PROCESS RULES
@@ -121,14 +123,14 @@
 **The Northern Collapse Sequence:**
 1. **July 1, 1863:** Lee dies (94%)
 2. **July 2-3, 1863:** Meade's 36-hour delay (~30.5 hours from initial report to pursuit commitment). Even a "perfect Meade" faces a structural minimum delay of 4–6 hours (organization, verification, distribution), so a hypothetical immediate pursuit still arrives roughly July 4 evening — too late to prevent Harrisburg's surrender. See `analysis/military/meade-36-hour-delay-telegraph-strategy-2025-12-17.md` (Dec 17, 2025) for hour-by-hour breakdown and Longstreet's telegraph strategy (open lines July 3–9; cut lines July 9). (91%)
-3. **July 3–8, 1863:** Harrisburg occupation. Early present July 3–5 only; **Early departs for Reading July 5.** Main body stays at Harrisburg. Meade holds west bank in strength (does not go to Baltimore). Reading raid = **planned contingency** (Early's division only). (92-94%)
-4. **July 5–12:** Early's raid on Reading (24–36 hrs); political panic/force diversion. Meade's catch-22: splits between Harrisburg and York.
-5. **July 10–11:** Early **slips past** York (light casualties); **cavalry clash at Wrightsville** (Hampton killed, Fitz Lee promoted). **July 15–16:** Pickett's breakthrough at Harrisburg. **July 12–14:** Reunion west of Gettysburg. Late July–early Aug: Potomac crossings; Meade sacked ~Aug 1. (88%)
-6. **July-Oct 1863:** Longstreet's 10-week raid through Pennsylvania-Maryland (~55k men) (88%)
-7. **Aug 1, 1863:** Meade sacked "for want of aggression" - THE PANIC MOVE (Lincoln sacks immediately after Longstreet returns across to Virginia, panic reaction that teaches him: panic = weakness) (92%)
-8. **Aug 3, 1863:** Warren appointed commander (young, aggressive, politically clean) (92%)
-9. **Late Oct 1863:** Battle of Hagerstown - Warren's desperate assault bloodily repulsed (90%)
-10. **Aug 25-Sep 9, 1863:** Rappahannock-Rapidan Campaign disaster - "Fifteen Days' Meat-Grinder" (15 days, ends with army cohesion collapse at Germanna) (~42,000 Union casualties, ~16,500 Confederate, 2.5:1 ratio) (82-85%)
+3. **July 3, 1863:** Harrisburg occupied and **held as the only reliable Susquehanna recrossing** (Wrightsville bridge burned Jun 28). Meade invests Camp Hill from the west bank with his whole army. *(Revised Dec 15, 2026, author-locked; see `edits/proposed-canon-rapidan-campaign-2026-12-15.md` §2d.)*
+4. **July 5–12:** **Early's division** raids Reading (24–36 hrs) and **returns to Harrisburg** along the east bank. **Washington takes the bait twice:** reinforcements diverted to Philadelphia; Hampton's cavalry crosses at Columbia–Wrightsville by boat, and Washington (thinking it's Early) orders I/II/XI Corps south over Meade's protest. **Jul 10–11:** Hampton killed skirmishing Custer east of York; Fitz Lee promoted.
+5. **~July 12–13:** **Pickett breaks out** through the thinned Camp Hill line; the ANV burns the Harrisburg bridges behind it. **Jul 13–18:** Cumberland Valley race; Meade concentrates at Gettysburg; **Hood holds the South Mountain gaps.** **~Jul 18–20:** Potomac recrossed at Williamsport. (~80%)
+6. *(Former "10-week raid" removed: the Pennsylvania phase lasts ~3 weeks, July only.)*
+7. **Aug 1, 1863:** Meade sacked - THE PANIC MOVE (no command change while rebels are north of the Potomac; the axe falls once they're across; his resignation is accepted). Teaches Lincoln: panic = weakness (92%)
+8. **Aug 3, 1863:** Warren appointed commander. **"This man fights."** Brigadier/chief engineer, senior officer at the Potomac crossing; promoted MG on appointment (92%)
+9. *(Battle of Hagerstown **deleted**, Dec 15, 2026.)*
+10. **Sep 1863 reconnaissance in force (~3.5k) and Oct 10-23, 1863:** Rappahannock-Rapidan Campaign - "Fourteen Days' Meat-Grinder" (revised Dec 16, 2026). Warren, the army's former chief engineer, knows the line is unassailable (the Warren Memorandum). He makes a token assault at Kelly's Ford, then withdraws; corps commanders slow-walk the withdrawal, and Longstreet and Hood grind it at the Rapidan fords and in the Wilderness (**~17,500 Union vs ~5,500 Confederate**, plus mass desertion). The point is the collapse of morale and confidence. Last hope of decisive victory dies (88%)
 8. **Oct 24, 1863 - Jan 1, 1864:** Investigation period - THE CAUTIOUS MOVE (Lincoln waits 2.5 months despite pressure, learns from Meade backlash) (93%)
 12. **Jan 1, 1864:** Warren relieved after "Mature Consideration Farce" (92%)
 10. **Jan 3, 1864:** Hancock assumes command (healthy - no Gettysburg wound) (92%)
@@ -178,7 +180,7 @@
 - **1865-1867:** "Last Hurrah" organized Northern raids (~50 major raids, 50k slaves freed)
 - **1866-1877:** NTL cattle economy develops (Fort Worth → Fort Smith/Little Rock → Memphis → Chicago)
 - **July 1867:** Joint USA-CSA Border Pacification Act (organized cells crushed by 1869)
-- **Dec 1867:** Toombs Act reopens African slave trade
+- **1867-69:** Toombs campaigns (1867), is inaugurated (1868), and wins the amendment convention fight to reopen the African trade (1868-69); repudiates the Erlanger bonds (1868)
 - **1868:** Global boycott triggered (Britain, France, etc.)
 - **1870-1873:** Panhandle Crisis - Eastern panhandle counties revolt against USA control
 - **1873:** California secedes peacefully (Treaty of San Francisco)
@@ -204,16 +206,18 @@
 ### 1895-1905: The Embers (Flickering Out)
 
 **Key Events:**
-- **1894-1905:** "Zombie decade" - slavery legally lingers on paper
+- **1894:** Free-womb law; slavery's future dies (~4M still enslaved)
+- **1894-1905:** The endgame: flight surges, militias balk, sharecropper conversion, regional buyouts, abolition-loan talks
 - **1898:** Cuba Mirror Effect - photos of Weyler's camps shame CSA
 - **1905:** Final legal abolition in CSA (constitutional convention) - "We will not be Cuba again"
 
 ### 1906-1919: The Quenching (Everything Calms Down)
 
 **Key Events:**
-- **1894-1907:** Pacific Alliance forms (California quietly absorbs Oregon/Washington economies)
-- **1914-1919:** WWI (no US entry, war lasts 5 years not 4)
-- **1917:** Zimmerman Telegram Crisis - Germany offers CSA Kentucky/Missouri, offers Mexico Texas, leaked, four-nation armed neutrality
+- **1894-1907:** Pacific Alliance forms (OR/WA in California's orbit, still U.S. states; they join California 1933-34)
+- **~1909-10:** Treaty of Honolulu: neutral Hawaii, Pearl Harbor shared; Japan buys the Philippines (CA-approved private loan)
+- **1914-1919:** WWI: no North American entry; the USA is the Allies' arsenal and banker; Allies win on points ~1919; moderate reparations; the Kaiser survives (see `world-building/reference/wwi-1914-1919.md`)
+- **1917:** Zimmerman Telegram: German meddling, not land theft; "the Concord is the message" (joint armed neutrality); Texas laughs ("Ask Santa Anna how it went")
 - **1919:** American Concord Treaty signed (USA, CSA, California, Texas) - FOUR nations, not three
 
 ### 1920-1939: The Ashes (Living in the Aftermath)
@@ -222,7 +226,8 @@
 - **1920s:** California leads civil rights legislation (pragmatic, not moral - "Can't afford to waste talent")
 - **1929:** Great Depression (still happens, timing/severity may differ)
 - **1930s-40s:** USA follows California's civil rights lead (no Southern bloc to filibuster)
-- **1939:** Europe burns again - **Stalin's USSR invades Poland, Kaiserreich Germany responds**
+- **1933-34:** Oregon and Washington join California
+- **1939:** Europe burns again - *(WWII canon superseded by default; fresh-canvas rework pending. Former version: Stalin invades Poland.)*
 
 **1939 European War Trigger (LOCKED):**
 - **NOT Hitler** - no Nazi Germany in NTL (no Versailles humiliation → no Hitler rise)
@@ -279,8 +284,8 @@
 
 **Social/Cultural Events That Never Happen:**
 - OTL Reconstruction (no "original sin → salvation" narrative)
-- OTL KKK (Night Riders are different - crushed 1877-1880, no second KKK)
-- OTL Jim Crow (racism exists but burns out differently, economically/regionally)
+- OTL KKK (Night Riders are different - crushed by Richmond for costing trade and labor, no second KKK)
+- OTL Jim Crow *terror* (lynching era). A legal/economic caste system does exist (crop lien, vagrancy, convict leasing)
 - 2025-style "woke" politics (never forms - see Cultural section)
 
 ### Category 2: Likely Still Happen (75-90% certainty)
@@ -315,14 +320,19 @@
 ### Treaty of Cincinnati (March 31, 1865) - PERMANENT LOCK
 
 **Key Articles:**
-- USA recognizes CSA as sovereign and independent
-- **Borders:** 11 seceded states + Tennessee (**West Virginia stays USA - LOCKED**)
-- **Native super-states recognized** (Article 4 - Five Civilized Tribes + Plains nations)
-- **Mormon Deseret recognized** (Article 7 - sovereign theocracy)
-- **Border States:** Kentucky and Missouri remain USA but neutral (no garrisons within 50 mi of Ohio River)
-- **Slavery:** Status quo ante bellum (legal in CSA, illegal in USA)
-- **Military:** Armies reduced to 25,000 each within 18 months
-- **Trade:** Most-favored-nation status (violated by USA with 300% tariffs after Toombs Act 1868)
+*Revised Dec 17, 2026 (author lock); full text in `world-building/reference/treaty-of-cincinnati-articles.md`.*
+- Art. 1: "The United States **consents to the separation**…and acknowledges the CSA" (separation by consent, not secession by right)
+- Art. 2: the 11 seceded states (**West Virginia stays USA - LOCKED**); joint boundary commission
+- Art. 3: KY, MO, MD, DE, WV remain U.S. states, **with no neutrality or garrison limits**
+- Art. 4: shared influence in Indian lands not under effective civil government of either party or Deseret (1818 Oregon model); Richmond trades away Texas's public lands, and Texas ratifies under formal protest
+- Art. 5: *(deleted: no D.C. clause)*
+- Art. 6: domestic institutions; **no extradition**; Confederate law returns to occupied land (**re-enslavement**); Black Union soldiers stay free
+- Art. 7: no reparations; mutual release of claims
+- Art. 8: MFN for 20 years (suspended by the USA after the Toombs Act)
+- Art. 9: free navigation of the Mississippi, deposit at New Orleans
+- Art. 10: *(deleted: no army caps; both sides demobilize because they're broke)*
+- Art. 11: effective on exchange of ratifications; the Senate passes it narrowly (summer 1865)
+- **Deseret:** independent in its own right (outside Article 4)
 
 **Signed by:** McClellan (USA), Jefferson Davis (CSA) at Burnet House, Cincinnati, 3pm, March 31, 1865.
 
@@ -340,7 +350,7 @@
 - **Four nations:** USA, CSA, California, Texas
 - Permanent seat: Monterey, California (neutral youngest sibling's territory)
 - Framework for cooperation without forcing unity
-- **Texas joins because:** Zimmerman Telegram (1917) threatens Texas directly (Mexico offered "get Texas back")
+- **Texas joins because:** it needs the guns to back up the bravado (the telegram itself is a joke to Texas); its price is the Concord making Mexico stop the Villa raids
 - **Family dynamic:** USA (oldest), CSA (middle), California (youngest), Texas (roommate who left CSA, came back for Thanksgiving)
 
 **Quartet Symbolism – Three-Plus-One:**
@@ -426,7 +436,7 @@
 - **1868:** Global boycott triggered (Britain, France)
 - **1865-1894:** Four Horsemen of Slavery's Apocalypse kill slavery (Raid + Boycott + Glut + Shame)
 - **1894:** "The Last Chain Falls" - slavery dies in practice
-- **1894-1905:** "Zombie decade" - legally lingers on paper
+- **1894-1905:** The endgame (free-womb law 1894; flight, conversion, loan talks)
 - **1898:** Cuba Mirror Effect - photos of Weyler's camps shame CSA
 - **1905:** Final legal abolition (constitutional convention)
 
@@ -471,7 +481,7 @@
 - **Capital:** San Francisco (not Sacramento)
 - **Why US lets it happen:** No moral foundation (just recognized CSA secession) and no military might (exhausted, no army within 1,500 miles)
 - **1875-1876:** California purchases Alaska from Russia (USA blockade fails)
-- **1894-1907:** Pacific Alliance forms (quietly absorbs Oregon/Washington economies)
+- **1894-1907:** Pacific Alliance forms (OR/WA in orbit; they join California 1933-34)
 
 **Character:** Pragmatic, business-first, "youngest sibling who moved out early and got rich." NOT moralistic.
 
@@ -483,7 +493,7 @@
 - **Mutual assured profit** - most stable relationship on planet
 
 **Pacific Alliance Structure:**
-- Oregon & Washington: NOT U.S. states - California aggressively lobbies (bribes) them into either not pursuing statehood or seceding. California invests ~$1.8B (1873-1907) to secure their accession to Pacific Alliance as independent entities
+- *(Superseded Dec 17, 2026: OR/WA stay U.S. states until they join California in 1933-34; motive geography.)* Former: Oregon & Washington: NOT U.S. states - California aggressively lobbies (bribes) them into either not pursuing statehood or seceding. California invests ~$1.8B (1873-1907) to secure their accession to Pacific Alliance as independent entities
 - Formal: Three equal votes on paper
 - Reality: California pays 70%, controls effectively
 
@@ -513,7 +523,7 @@
 **See:** `world-building/05-regions-and-nations.md (Native Super-States section)` for detailed analysis of Article 4 motivations
 
 ### Mormon Deseret (LOCKED)
-- Recognized in Treaty of Cincinnati Article 7 (1865)
+- Independent in its own right; outside Treaty of Cincinnati Article 4 (1865)
 - **Sovereign theocracy** - "Leave us alone and we'll leave you alone"
 - **Borders:** Utah + southern Nevada + slices of AZ/CO/ID
 - **Why it survives:** USA and CSA terrified of another Mormon War, Brigham Young commands 15k armed men
@@ -589,7 +599,7 @@
 **Five Killer Blows:**
 1. No single moral superpower (three exhausted, mutually cancelling nations)
 2. No "original sin → salvation" narrative (slavery dies of economics, not Northern victory)
-3. No KKK/Jim Crow legacy (Night Riders crushed 1877-1880, no second KKK)
+3. Caste, not terror: legal and economic hierarchy without a lynching regime (no Reconstruction grievance; Night Riders crushed by Richmond for costing trade and labor)
 4. No 1960s generational explosion (no Vietnam, no civil rights victory)
 5. California as sovereign nation (not academic factory - laughs at moral philosophy)
 
@@ -641,7 +651,7 @@
 Racial equality spectrum across North American shards (1-10 scale, where 10 = utopian meritocracy):
 - **California:** 8.5-9.0 (pragmatic meritocracy, "honest greed")
 - **USA:** 7.0-7.5 (middling tolerance, no slavery baggage)
-- **CSA:** 6.5-7.0 (urban 7.5, rural 5.5-6.0; slow progress, no Jim Crow)
+- **CSA:** 6.5-7.0 (urban 7.5, rural 5.5-6.0; slow progress; caste, not terror)
 - **Sequoyah:** 6.5-7.0 (pragmatic integration, internal tensions)
 - **Plains Nations:** 5.0-6.0 (survival-mode insularity)
 - **Mormon Deseret:** 5.5-6.5 (religious hierarchy, commercial tolerance)
@@ -707,7 +717,7 @@ All housed in Institute Hall with iconic Tick/Tock clocks flanking entrance. See
 6. **DO NOT** forget the North **lost** - no "we saved you" narrative
 7. **DO NOT** forget Lincoln **never signs treaty** (loses election, McClellan signs)
 8. **DO NOT** forget West Virginia **stays USA** (LOCKED) — note: 1873 Panhandle Accord returned eastern panhandle counties (Jefferson, Berkeley, Morgan) to CSA/Virginia as post-Treaty modification after crisis ("Port Royal of Appalachia" — smuggling hub, alienated zone), but West Virginia remains USA state. **See:** `world-building/reference/panhandle-crisis-1870-1873.md` for full details.
-9. **DO NOT** forget Mormon Deseret **sovereign theocracy** (Article 7)
+9. **DO NOT** forget Mormon Deseret **sovereign theocracy** (independent; outside Article 4)
 10. **DO NOT** forget Northern Collapse sequence is **LOCKED** - no heroic last stands
 11. **DO NOT** assume Grant becomes general-in-chief (never promoted)
 12. **DO NOT** assume Atlanta falls (besieged but never falls)
@@ -821,7 +831,7 @@ All housed in Institute Hall with iconic Tick/Tock clocks flanking entrance. See
 - **Patrick Cleburne:** `/characters/confederate/patrick-cleburne.md` (Character profile), `/analysis/political/cleburne-cashiering-martyred-prophet-2025-12-15.md` (Cashiering analysis and post-war role)
 - **Civil Rights Timeline (1920s-1950s):** `/world-building/reference/civil-rights-timeline-1920s-1950s.md` (California leads, USA/CSA follow)
 - **American vs. European Anti-Semitism:** `/world-building/reference/american-antisemitism-vs-european.md` (Comparative analysis, fade mechanism)
-- **European War 1939 Trigger:** `/world-building/reference/european-war-1939-trigger.md` (Stalin aggression, NOT Hitler)
+- **European War 1939 Trigger:** `/world-building/reference/european-war-1939-trigger.md` (*superseded by default, Dec 17, 2026; WWII rework pending*)
 - **Racial Dynamics Spectrum (1939):** `/world-building/reference/racial-dynamics-spectrum-1939.md` (Foundational reference document - measurement/benchmark of racial equality across all North American shards)
 - **Appomattox College:** `/world-building/08-reference-data.md (Appomattox College section)` (Joint USA-CSA military-diplomatic academy, 1909-1939+)
 - **Appomattox College Annexes:** `/world-building/reference/appomattox-college-annexes-overview.md` (Master overview of five empirical observatories, 1910-1934)

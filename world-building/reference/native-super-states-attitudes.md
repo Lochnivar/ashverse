@@ -153,6 +153,7 @@ The Big Three's "protection" costs little (some pride, some autonomy) but buys s
 - Amused eye-rolls at condescension
 - Strategic exploitation of system gaps
 - Extensive network of "minor treaties" (see below)
+> *Open item (Dec 17, 2026 lock): the "minor treaties" workaround assumes Article 4 requires U.S.–CSA approval for Native foreign treaties. The revised Article 4 (shared influence; each party may make treaties) doesn't say that. Rework the workaround or add the requirement back.*
 - Quietly profits while appearing deferential
 
 **Sentiment:** "Their condescension buys our sovereignty. We'll take it."

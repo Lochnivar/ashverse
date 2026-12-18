@@ -18,11 +18,12 @@ Pragmatic, business-first culture prioritizes ability over ancestry. Heavy Pacif
 No direct slavery baggage reduces guilt cycles. Industrial polyglot society tolerates diversity but retains 19th-century ethnic clannishness (anti-Irish, anti-Black, anti-Catholic labor prejudices). Race correlates with class; no strong national anti-racism narrative means lingering cultural habits without organized terror. Middling, unheroic tolerance.
 
 **Confederate States of America:** 6.5–7.0 (regional variation: urban 7.5, rural 5.5–6.0)  
-Deepest cultural imprint from centuries of slavery. Post-1905 abolition, informal social hierarchies persist longest (church seating, dating norms, promotions). Hayseed populism occasionally crosses racial lines on class issues; oil/industry forces workplace integration; Cuba Mirror Effect creates generational shame. Progress slow and uneven — clear divides remain, but no legal Jim Crow or woke backlash.
+Deepest cultural imprint from centuries of slavery. Post-1905 abolition, informal social hierarchies persist longest (church seating, dating norms, promotions). Hayseed populism occasionally crosses racial lines on class issues; oil/industry forces workplace integration; Cuba Mirror Effect creates generational shame. Progress slow and uneven — clear divides remain: a caste hierarchy enforced by contract and custom rather than terror; labor-control statutes from 1905 erode unevenly (revised Dec 17, 2026; see `caste-not-terror.md`). No woke backlash.
 
 ## Sovereign Shards
 
 **Sequoyah (Cherokee-core Native super-state):** 6.5–7.0  
+*Revised Dec 17, 2026: Sequoyah is **a gate, not an open door**. ~200k reach it; most transit onward or live as permit residents; a minority are adopted. It stays Native-majority (see `native-nations-sequoyah.md`).*
 Relative economic success (cattle, timber, oil) drives pragmatic integration of ~200k escaped slaves and others. Cherokee institutional core absorbs immigrants, but tribal blood-quantum preferences and historical Black slavery create second-class tensions for non-Natives. Multi-racial refuge with strong internal "us vs. them" dynamics.
 
 **Plains Nations (fragmented confederacies):** 5.0–6.0  

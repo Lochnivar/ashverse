@@ -24,8 +24,8 @@ The war continues because Longstreet's withdrawal preserves the ANV at ~55,000-5
 **A2:** **ANSWERED - See `world-building/northern-collapse-1863-1865.md`**
 
 The exact locked sequence:
-- **Jul–Oct 1863:** Longstreet's 10-week Pennsylvania–Maryland raid (Harrisburg occupied; Early's raid on Reading; Meade stays at Harrisburg then splits; Early slips past York; Pickett at Harrisburg; reunion west of Gettysburg; burns railroads, levies)
-- **Late Oct 1863:** Battle of Hagerstown ("Meade's Last Throw") – Meade repulsed, loses 9k men for nothing
+- **Jul 1863 (~3 weeks):** Harrisburg held as the only reliable Susquehanna crossing; Early raids Reading and returns; Washington diverts Meade twice (Philadelphia; Hampton's Wrightsville crossing, Hampton killed east of York); Pickett breaks out at Camp Hill ~Jul 12–13, bridges burned; Hood holds the South Mountain gaps; Potomac recrossed ~Jul 18–20 *(revised Dec 15, 2026)*
+- *(Battle of Hagerstown deleted, Dec 15, 2026. The last hope dies in the Oct 1863 Meat-Grinder: revised Dec 16, a token assault then a grinding withdrawal, ~17.5k Union vs ~5.5k plus mass desertion. Warren appointed Aug 3: "This man fights.")*
 - **Aug 1, 1863:** Lincoln sacks Meade - THE PANIC MOVE (immediately after Longstreet returns across to Virginia, panic reaction that teaches Lincoln: panic = weakness)
 - **Spring 1864:** Longstreet digs in, sends cavalry raids into Kentucky/Missouri
 - **June 14 - July 14, 1864:** Pickett's Raid (14k men, 30 days actual raiding, newspapers report "FORTY DAYS OF TERROR!")
@@ -463,6 +463,8 @@ Just fire in the cotton, freedom on the hoof.
 - **CSA:** Furious betrayal – they've spent a decade proving they're "civilised." War declaration follows within a week
 - **California:** Laughs for three days, then declares war purely for the moral high ground (and to sell more oil)
 
+> *Superseded Dec 17, 2026: no war entry; "the Concord is the message" (joint armed neutrality), four members including Texas. See `world-building/reference/wwi-1914-1919.md`. Cables went to San Francisco, not Sacramento.*
+
 **The outcome:** Germany's "clever" plan unites all three American republics against them faster than any Allied propaganda could have. By April 1917 the continent is fully in the war together for the first time since 1861. Known in 2025 as "The Greatest Peace Initiative Germany Never Intended to Make."
 
 **Q20:** How does the "American Concord" triad function? Is it:
@@ -475,7 +477,7 @@ Just fire in the cotton, freedom on the hoof.
 
 **It is a treaty-based, permanent, but deliberately loose and toothless framework that works only because all three republics know the alternative is disaster.**
 
-**Official name:** Treaty of American Concord (signed 1921, renewed every 10 years)
+**Official name:** Treaty of American Concord (signed 1921, renewed every 10 years) *(Open conflict: 1919 elsewhere in canon. Four members, Texas included; the summit rotation needs a Texas stop, e.g., Austin.)*
 
 **Features:**
 - **Legal form:** Treaty (ratified by all three legislatures)
@@ -486,7 +488,7 @@ Just fire in the cotton, freedom on the hoof.
 - **Real power:** California bankrolls 55–65% of joint naval construction and gets quiet veto on anything stupid (money talks)
 
 **How it works in practice (1925–2025):**
-- **Japan threatens Philippines (1937):** Treaty says "consult" → California moves fleet, U.S. & CSA quietly agree to sell oil at "friendly" prices
+- *(Deleted Dec 17, 2026: Japan owns the Philippines from ~1909–10; see `world-building/reference/california-pacific.md` §2a.)*
 - **German U-boat sinks CSA freighter (1940):** Treaty says "consider joint measures" → California hosts 72-hour summit in Bermuda. Germany backs down
 - **Border incident between U.S. & CSA (1952):** Nothing in treaty covers it → California threatens to cut both out of Pacific trade. Incident over in a week
 

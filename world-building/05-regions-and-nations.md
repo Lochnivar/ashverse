@@ -27,6 +27,7 @@
 - `world-building/california/ca-council-arbiter.md`
 
 ## I. NATIVE SUPER-STATES
+> **REVISED (Dec 17, 2026 author lock):** see `world-building/reference/native-nations-sequoyah.md`. **Only Sequoyah is clearly defined.** The polity tables below are **an 1865 snapshot of who held what**, not fixed borders; holdings shift, and the strongest confederation holds the core. Sequoyah is a **Cherokee-led confederation holding the core of the old Indian Territory** (others join, ally, or leave), and it is **a gate, not an open door**: sanctuary and transit, selective adoption, communal land as the gatekeeper, never Black-majority. North Texas and Comanchería are **a symbiotic frontier with Texas**. Dakota and Navajo borders are **traditional ranges as held in 1865** (not the 1868 treaties). The Council of the Four Roads and later bodies are **loose, on-and-off**. Arizona devolves to Native control.
 
 ### **LOCKED CANON - NO CHANGES ALLOWED**
 
@@ -91,6 +92,7 @@ The Native super-states are **not** super-powers. They are **embattled survivors
 | **1919** | Formal "Confederated Indigenous Nations" customs union (trade only). |
 
 ### Sequoyah: The Slave Refuge
+> *Revised Dec 17, 2026: read "refuge" as **sanctuary and transit, not settlement**. ~200k **reach** Sequoyah; most move on or live as permit residents without land rights; a minority are adopted.*
 
 **Sequoyah becomes the **refuge** for escaped slaves and dissidents, giving it economic and moral leverage.**
 
@@ -256,6 +258,7 @@ California's secession is fundamentally a **"Well if they can do it, so can we"*
 The US has neither the moral authority nor the military capability to force California to stay. California secedes because it can, and the US lets it because it must.
 
 ### Oregon and Washington: California's Strategic Investment
+> **SUPERSEDED (Dec 17, 2026 author lock).** Oregon and Washington remain **U.S. states** in California's orbit (1894 Portland Articles; 1907 Treaty of Astoria) and **join California by negotiated treaty in 1933–34**. Geography is the motive and money greases it; the Depression is the final straw. See `world-building/reference/california-pacific.md` §6.
 
 **Important:** California does **not** take Oregon and Washington with it when it leaves (1873), but California aggressively lobbies (bribes) them to prevent US statehood or cause secession.
 
@@ -298,6 +301,7 @@ The fundamental concern: Oregon and Washington represent a potential US beachhea
 - Younger sibling role - "We don't care who was right. We care who's still rich."
 
 ### California-Japan Relationship
+> *Revised Dec 17, 2026: see `world-building/reference/california-pacific.md` §2–2a (the soft East/West Pacific line; the Treaty of Honolulu and neutral Hawaii; the Philippines as Japan's price) and `wwi-1914-1919.md` §E (California charges for its silence on each Japanese expansion).*
 
 **1895-1939: Pacific Understanding**
 - **1895:** Japan-California trade agreement signed

@@ -1,5 +1,7 @@
 # Abraham Lincoln (1809-1865)
 
+> **⚠ SUPERSEDED IN PART (Dec 15, 2026, author-locked):** the Harrisburg → Potomac sequence, Hagerstown, and the Rapidan figures were revised. Harrisburg is held as the only reliable Susquehanna crossing; Early raids Reading and returns; Hampton crosses at Wrightsville and is killed east of York; Pickett breaks out at Camp Hill (~Jul 12–13) and the bridges burn; Hood holds the South Mountain gaps; the Potomac is recrossed ~Jul 18–20. **No Battle of Hagerstown.** Meat-Grinder (revised Dec 16): Warren's token assault at Kelly's Ford, then a grinding withdrawal at the Rapidan fords and in the Wilderness; ~17.5k Union vs ~5.5k plus mass desertion. **Authoritative:** `canon-master-document.md` and `edits/proposed-canon-rapidan-campaign-2026-12-15.md`. Where this file disagrees, those win.
+
 **Status:** HISTORICAL FIGURE - LOCKED CANON | **Visualize as:** Daniel Day-Lewis (2012 Lincoln, but twenty pounds lighter, eyes dead, voice cracked by grief)
 
 ## Basics
@@ -154,7 +156,7 @@
 - **Meade's Sacking:** Appointed August 3, 1863 as replacement
 - **Command:** Takes over demoralized army, tries to rebuild
 - **Rappahannock-Rapidan Campaign:** October 10-23, 1863 - disastrous fall offensive
-- **The Meat-Grinder:** 45,600 Union casualties, zero gains
+- **The Meat-Grinder:** ~17,500 Union casualties (token assault, then a grinding withdrawal), zero gains
 - **Relief:** January 1, 1864 after "Mature Consideration Farce"
 - **Remembered as Failure:** The general who sacrificed 45,000 men for nothing
 

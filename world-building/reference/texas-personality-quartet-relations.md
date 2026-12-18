@@ -180,6 +180,7 @@ Profit matters, but **pride and principle matter more**.
 ## The American Concord (1919): Texas Joins
 
 ### The 1917 Zimmerman Telegram Crisis
+> **SUPERSEDED (Dec 17, 2026 lock):** Texas is **not** "directly threatened" and doesn't join a war. It finds the telegram hilarious bravado ("Come and take it. Mexico tried that in '36. Ask Santa Anna how it went.") and joins the Concord very reluctantly because it needs the guns behind the bravado. Its price: the Concord makes Mexico stop the Villa raids. Texas oil sells abroad under the Sequoyah–Texas market division; U-boats target its tankers. See `wwi-1914-1919.md`.
 
 **What Happened:**
 - Germany offers CSA: "Join us, get Kentucky and Missouri back"
